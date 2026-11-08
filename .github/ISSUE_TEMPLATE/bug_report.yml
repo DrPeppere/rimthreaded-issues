@@ -1,0 +1,76 @@
+name: Bug report
+description: Something goes wrong with RimThreaded (errors, freezes, crashes, slowdowns, wrong behaviour).
+title: "[Bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! The quickest way: in RimWorld open **Options > Mod settings > RimThreaded > Report a problem**,
+        click **Save report**, then **Open report page** - this form opens with the version and PC fields filled in.
+        Attach the saved `report-....txt` file at the bottom.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you were doing, the game speed, and when it started. Steps to make it happen again help a lot.
+      placeholder: "e.g. At 4x speed during a raid the game froze for 10 seconds, then errors appeared."
+    validations:
+      required: true
+  - type: dropdown
+    id: when
+    attributes:
+      label: When does it happen?
+      options:
+        - While loading the game or the mod list
+        - In the main menu
+        - In a colony, everyday play
+        - During a raid or big fight
+        - After hours of play / on a large colony
+        - Other (described above)
+    validations:
+      required: true
+  - type: dropdown
+    id: without-rt
+    attributes:
+      label: Does it also happen without RimThreaded?
+      description: Turning RimThreaded off and trying again tells us whether the problem is ours or another mod's.
+      options:
+        - "No, only with RimThreaded"
+        - "Yes, also without RimThreaded"
+        - "Didn't try"
+    validations:
+      required: true
+  - type: input
+    id: rt-version
+    attributes:
+      label: RimThreaded version
+      description: Filled in by the in-game button, or see the top of the report file.
+  - type: input
+    id: game-version
+    attributes:
+      label: RimWorld version
+  - type: input
+    id: mod-count
+    attributes:
+      label: Number of active mods
+  - type: textarea
+    id: specs
+    attributes:
+      label: PC specs
+      description: Filled in by the in-game button (CPU, RAM, graphics card, Windows version).
+      render: text
+  - type: textarea
+    id: report
+    attributes:
+      label: Report file
+      description: Drag the saved report-....txt file here (and the -log.txt file if you saved the full log). You can also paste the report text.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before sending
+      options:
+        - label: I am using the latest RimThreaded version from the Workshop.
+        - label: I looked at the open reports and this one is not already there.
