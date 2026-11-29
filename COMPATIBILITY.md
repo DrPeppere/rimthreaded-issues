@@ -32,6 +32,12 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386) | `ryder.turnitonoff` | On the original RimThreaded's list (2021), not retested yet |  |  |
 | [Windows](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Windows) | `Owlchemist.Windows` | On the original RimThreaded's list (2021); newest version is for 1.4 |  |  |
 
+## 🟡 Being checked (1)
+
+| Mod | packageId | What | Since | Reports |
+|---|---|---|---|---|
+| [World Tech Level](https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030) | `m00nl1ght.WorldTechLevel` | Does not load with RimThreaded: its patch on pawn backstory generation finds the game code already changed by RimThreaded. A general fix (RimThreaded changes such methods after every other mod) is being written. |  |  |
+
 ## 🟢 Patched (38)
 
 | Mod | packageId | What | Since | Reports |
@@ -75,4 +81,4 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
-_Updated 2026-11-29 07:10 UTC._
+_Updated 2026-11-29 09:47 UTC._

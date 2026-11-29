@@ -179,6 +179,16 @@
    "workshop": ""
   },
   {
+   "id": "m00nl1ght.WorldTechLevel",
+   "name": "World Tech Level",
+   "status": "investigating",
+   "note": "Does not load with RimThreaded: its patch on pawn backstory generation finds the game code already changed by RimThreaded. A general fix (RimThreaded changes such methods after every other mod) is being written.",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "3414187030"
+  },
+  {
    "id": "brrainz.achtung",
    "name": "Achtung!",
    "status": "patched",
@@ -663,5 +673,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-29 07:10 UTC"
+ "updated": "2026-11-29 09:47 UTC"
 }
