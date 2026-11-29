@@ -179,26 +179,6 @@
    "workshop": ""
   },
   {
-   "id": "zeracronius.dynamictradeinterface",
-   "name": "Dynamic Trade Interface",
-   "status": "investigating",
-   "note": "Found: orbital trades (opened from the comms console) showed a blank trade screen with RimThreaded. A colonist's comms job runs on a worker thread, and the trade window opened from there could not set itself up. Fixed in RimThreaded (windows are now always opened on the main thread); ships with the next update after m211.",
-   "since": "",
-   "reports": [],
-   "fixes": [],
-   "workshop": "3020706506"
-  },
-  {
-   "id": "hobtook.tradeui",
-   "name": "Trade UI Revised",
-   "status": "investigating",
-   "note": "Works with RimThreaded on its own (tested 2026-11-28: comms console and direct trades). The blank trade screen reported with it comes from Dynamic Trade Interface when both are loaded; that fix ships with the next update after m211.",
-   "since": "",
-   "reports": [],
-   "fixes": [],
-   "workshop": "2683622537"
-  },
-  {
    "id": "brrainz.achtung",
    "name": "Achtung!",
    "status": "patched",
@@ -299,6 +279,18 @@
     "DbhBedpanReserve"
    ],
    "workshop": "836308268"
+  },
+  {
+   "id": "zeracronius.dynamictradeinterface",
+   "name": "Dynamic Trade Interface",
+   "status": "patched",
+   "note": "Orbital trades opened from the comms console (and trades a colonist walks up to) showed a blank trade screen with RimThreaded: the colonist's job runs on a worker thread and the trade window could not set itself up there. Fixed in m212.",
+   "since": "m212",
+   "reports": [],
+   "fixes": [
+    "Windows a worker thread asks for open on the main thread (off: -rtwindowmain=off)"
+   ],
+   "workshop": "3020706506"
   },
   {
    "id": "MemeGoddess.GiddyUp",
@@ -467,6 +459,16 @@
    "workshop": ""
   },
   {
+   "id": "hobtook.tradeui",
+   "name": "Trade UI Revised",
+   "status": "patched",
+   "note": "Works with RimThreaded on its own. The blank trade screen reported with it came from Dynamic Trade Interface when both were loaded; fixed in m212.",
+   "since": "m212",
+   "reports": [],
+   "fixes": [],
+   "workshop": "2683622537"
+  },
+  {
    "id": "VanillaExpanded.VEE",
    "name": "Vanilla Events Expanded",
    "status": "patched",
@@ -530,6 +532,18 @@
     "VfeTribalsNoUi"
    ],
    "workshop": "3079786283"
+  },
+  {
+   "id": "oskarpotocki.vanillafurnitureexpanded",
+   "name": "Vanilla Furniture Expanded",
+   "status": "patched",
+   "note": "Sitting at furniture that faces a direction (ExtendedSitFacing) could error when the joy job ended in the same tick its sound played; this is the mod's own timing, which RimThreaded now guards.",
+   "since": "m212",
+   "reports": [],
+   "fixes": [
+    "Toil tick chain guard (off: -rttoilchain=off)"
+   ],
+   "workshop": ""
   },
   {
    "id": "VanillaExpanded.VMemesE",
@@ -649,5 +663,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-29 06:06 UTC"
+ "updated": "2026-11-29 07:09 UTC"
 }

@@ -32,14 +32,7 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386) | `ryder.turnitonoff` | On the original RimThreaded's list (2021), not retested yet |  |  |
 | [Windows](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Windows) | `Owlchemist.Windows` | On the original RimThreaded's list (2021); newest version is for 1.4 |  |  |
 
-## 🟡 Being checked (2)
-
-| Mod | packageId | What | Since | Reports |
-|---|---|---|---|---|
-| [Dynamic Trade Interface](https://steamcommunity.com/sharedfiles/filedetails/?id=3020706506) | `zeracronius.dynamictradeinterface` | Found: orbital trades (opened from the comms console) showed a blank trade screen with RimThreaded. A colonist's comms job runs on a worker thread, and the trade window opened from there could not set itself up. Fixed in RimThreaded (windows are now always opened on the main thread); ships with the next update after m211. |  |  |
-| [Trade UI Revised](https://steamcommunity.com/sharedfiles/filedetails/?id=2683622537) | `hobtook.tradeui` | Works with RimThreaded on its own (tested 2026-11-28: comms console and direct trades). The blank trade screen reported with it comes from Dynamic Trade Interface when both are loaded; that fix ships with the next update after m211. |  |  |
-
-## 🟢 Patched (35)
+## 🟢 Patched (38)
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
@@ -51,6 +44,7 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Character Editor](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Character+Editor) | `void.charactereditor` | 1 fix inside RimThreaded (off switch: -rtmodfix:CharacterEditorIcon=off) | 2026-11 |  |
 | [Combat Extended](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Combat+Extended) | `CETeam.CombatExtended` | 5 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) | `Dubwise.DubsBadHygiene` | 1 fix inside RimThreaded (off switch: -rtmodfix:DbhBedpanReserve=off) | 2026-11 |  |
+| [Dynamic Trade Interface](https://steamcommunity.com/sharedfiles/filedetails/?id=3020706506) | `zeracronius.dynamictradeinterface` | Orbital trades opened from the comms console (and trades a colonist walks up to) showed a blank trade screen with RimThreaded: the colonist's job runs on a worker thread and the trade window could not set itself up there. Fixed in m212. | m212 |  |
 | [Giddy-Up 2](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Giddy-Up+2) | `MemeGoddess.GiddyUp` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [GrimWorld 40,000 - Framework](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=GrimWorld+40%2C000+-+Framework) | `Grimworld.Framework` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552) | `Orion.Hospitality` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
@@ -64,11 +58,13 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Shield Generators](https://steamcommunity.com/sharedfiles/filedetails/?id=2540563802) | `neronix17.shieldgenerators` | 1 fix inside RimThreaded (off switch: -rtmodfix:CoolingPlugFast=off) | 2026-11 |  |
 | [Smarter Construction](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Smarter+Construction) | `dhultgren.smarterconstruction` | 1 fix inside RimThreaded (off switch: -rtmodfix:ScPositionCacheLock=off) | 2026-11 |  |
 | [SpeakUp](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=SpeakUp) | `jpt.speakup` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Trade UI Revised](https://steamcommunity.com/sharedfiles/filedetails/?id=2683622537) | `hobtook.tradeui` | Works with RimThreaded on its own. The blank trade screen reported with it came from Dynamic Trade Interface when both were loaded; fixed in m212. | m212 |  |
 | [Vanilla Events Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742) | `VanillaExpanded.VEE` | 1 fix inside RimThreaded (off switch: -rtmodfix:VeeCargoShipCopies=off) | 2026-11 |  |
 | [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013) | `OskarPotocki.VanillaFactionsExpanded.Core` | 5 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Vanilla Factions Expanded - Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2938820380) | `OskarPotocki.VFE.Empire` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Vanilla Factions Expanded - Insectoids 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3309003431) | `OskarPotocki.VFE.Insectoid2` | 1 fix inside RimThreaded (off switch: -rtmodfix:Vfei2WallDestroy=off) | 2026-11 |  |
 | [Vanilla Factions Expanded - Tribals](https://steamcommunity.com/sharedfiles/filedetails/?id=3079786283) | `OskarPotocki.VFE.Tribals` | 1 fix inside RimThreaded (off switch: -rtmodfix:VfeTribalsNoUi=off) | 2026-11 |  |
+| [Vanilla Furniture Expanded](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Furniture+Expanded) | `oskarpotocki.vanillafurnitureexpanded` | Sitting at furniture that faces a direction (ExtendedSitFacing) could error when the joy job ended in the same tick its sound played; this is the mod's own timing, which RimThreaded now guards. | m212 |  |
 | [Vanilla Memes Expanded](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Memes+Expanded) | `VanillaExpanded.VMemesE` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Vanilla Psycasts Expanded](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Psycasts+Expanded) | `VanillaExpanded.VPsycastsE` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Vanilla Races Expanded - Archon](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Races+Expanded+-+Archon) | `vanillaracesexpanded.archon` | 1 fix inside RimThreaded (off switch: -rtmodfix:TranscendentDoubleWeapon=off) | 2026-11 |  |
@@ -79,4 +75,4 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
-_Updated 2026-11-29 06:06 UTC._
+_Updated 2026-11-29 07:09 UTC._
