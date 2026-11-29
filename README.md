@@ -5,6 +5,7 @@ Bug reports and the mod compatibility list for **RimThreaded Overclocked**, the 
 
 - **[Report board](REPORTS.md)**: every report sent from the game, and where it stands.
 - **[Mod compatibility](COMPATIBILITY.md)**: mods that RimThreaded patches itself, and mods that cannot be used with it.
+- **[Searchable view](https://drpeppere.github.io/rimthreaded-issues/)**: both lists in one page, with search and color filters.
 
 | Color | On the report board | On the compatibility list |
 |---|---|---|

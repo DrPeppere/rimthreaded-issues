@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RimThreaded Overclocked: reports and mod compatibility</title>
+<meta name="description" content="Bug report board and mod compatibility list for RimThreaded Overclocked (RimWorld 1.7).">
+<style>
+:root {
+  --bg: #f7f7f5; --panel: #ffffff; --text: #1d1d1b; --muted: #6b6b66; --line: #e3e3de; --accent: #2f6fb3;
+  --yellow: #c99a06; --yellow-bg: #fff4cc; --orange: #c2620c; --orange-bg: #ffe6d1;
+  --green: #1e7f3c; --green-bg: #d9f2e0; --red: #b4232c; --red-bg: #fbdcdc; --grey: #6b6b66; --grey-bg: #ececea;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161614; --panel: #1f1f1d; --text: #ecece8; --muted: #a2a29b; --line: #34342f; --accent: #6ea8e6;
+    --yellow: #f0c43c; --yellow-bg: #3d3210; --orange: #f39a4e; --orange-bg: #3e2612;
+    --green: #5bd07f; --green-bg: #15341f; --red: #f0767c; --red-bg: #3f1a1c; --grey: #b5b5ae; --grey-bg: #2c2c29;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 24px; margin: 0 0 4px; }
+.sub { color: var(--muted); margin: 0 0 20px; }
+.tabs { display: flex; gap: 6px; border-bottom: 1px solid var(--line); margin-bottom: 14px; flex-wrap: wrap; }
+.tab { background: none; border: 0; border-bottom: 3px solid transparent; padding: 8px 12px; font: inherit; color: var(--muted); cursor: pointer; }
+.tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); font-weight: 600; }
+.bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+.bar input { flex: 1 1 240px; min-width: 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--text); font: inherit; }
+.chip { border: 1px solid var(--line); background: var(--panel); color: var(--text); border-radius: 999px; padding: 5px 11px; font: inherit; font-size: 13px; cursor: pointer; }
+.chip[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+tr.hit td { background: var(--yellow-bg); }
+td.sum { min-width: 280px; }
+code { font-size: 12.5px; color: var(--muted); word-break: break-all; }
+.pill { display: inline-block; white-space: nowrap; border-radius: 999px; padding: 2px 9px; font-size: 12.5px; font-weight: 600; }
+.s-unread, .s-investigating-mod { color: var(--yellow); background: var(--yellow-bg); }
+.s-investigating { color: var(--orange); background: var(--orange-bg); }
+.s-patched { color: var(--green); background: var(--green-bg); }
+.s-incompatible { color: var(--red); background: var(--red-bg); }
+.s-notours { color: var(--grey); background: var(--grey-bg); }
+.num { font-weight: 700; white-space: nowrap; }
+.muted { color: var(--muted); }
+.count { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+footer { color: var(--muted); font-size: 13px; margin-top: 18px; }
+@media (max-width: 700px) {
+  .hide-sm { display: none; }
+  th, td { padding: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>RimThreaded Overclocked</h1>
+  <p class="sub">Bug report board and mod compatibility list for the RimWorld 1.7 multithreading mod
+    (<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3847430588">Steam Workshop</a>).
+    Send a report in game: Options &gt; Mod settings &gt; RimThreaded Overclocked &gt; Report a problem.</p>
+
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tab-reports" aria-selected="true">Reports</button>
+    <button class="tab" role="tab" id="tab-mods" aria-selected="false">Mod compatibility</button>
+  </div>
+
+  <div class="bar">
+    <input id="q" type="search" placeholder="Search: report number, mod name, packageId, text" aria-label="Search">
+    <div id="chips" class="bar" style="margin:0"></div>
+  </div>
+  <p class="count" id="count"></p>
+  <div class="panel"><table id="tbl"></table></div>
+  <footer id="foot">Loading...</footer>
+</div>
+<script>
+const REPORT = {
+  unread: ["Unread", "s-unread", "landed, not looked at yet"],
+  investigating: ["Looking into it", "s-investigating", "read, cause not found yet"],
+  patched: ["Patched", "s-patched", "fixed in RimThreaded"],
+  incompatible: ["Incompatible", "s-incompatible", "a mod that cannot be used with RimThreaded"],
+  notours: ["Not RimThreaded", "s-notours", "also happens without RimThreaded"]
+};
+const MOD = {
+  incompatible: ["Incompatible", "s-incompatible", "do not use together with RimThreaded"],
+  investigating: ["Being checked", "s-investigating-mod", "reported, being tested"],
+  notours: ["Not RimThreaded", "s-notours", "has a problem of its own on 1.7"],
+  patched: ["Patched", "s-patched", "RimThreaded fixes its problems itself (each fix has its own off switch)"]
+};
+let db = { reports: [], mods: [] }, view = "reports", filter = null, hitId = null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const pill = (map, st) => { const m = map[st] || [st, "s-notours", ""]; return `<span class="pill ${m[1]}" title="${esc(m[2])}">${esc(m[0])}</span>`; };
+const modLink = m => {
+  const url = m.workshop ? `https://steamcommunity.com/sharedfiles/filedetails/?id=${encodeURIComponent(m.workshop)}`
+    : `https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=${encodeURIComponent(m.name)}`;
+  return `<a href="${url}" rel="noopener">${esc(m.name)}</a>`;
+};
+
+function chips() {
+  const map = view === "reports" ? REPORT : MOD, rows = view === "reports" ? db.reports : db.mods;
+  const n = st => rows.filter(r => r.status === st).length;
+  let h = `<button class="chip" data-st="" aria-pressed="${filter === null}">All (${rows.length})</button>`;
+  for (const st of Object.keys(map)) if (n(st)) h += `<button class="chip" data-st="${st}" aria-pressed="${filter === st}">${esc(map[st][0])} (${n(st)})</button>`;
+  $("chips").innerHTML = h;
+  $("chips").querySelectorAll(".chip").forEach(b => b.onclick = () => { filter = b.dataset.st || null; render(); });
+}
+
+function render() {
+  chips();
+  const q = $("q").value.trim().toLowerCase();
+  const mods = Object.fromEntries(db.mods.map(m => [m.id.toLowerCase(), m]));
+  let html = "", shown = 0;
+  if (view === "reports") {
+    html = `<thead><tr><th>Report</th><th>Status</th><th class="hide-sm">Date</th><th class="hide-sm">RimThreaded</th><th class="hide-sm">RimWorld</th><th class="hide-sm">Mods</th><th>Summary</th><th>Mods involved</th><th class="hide-sm">Fixed in</th></tr></thead><tbody>`;
+    for (const r of db.reports) {
+      if (filter && r.status !== filter) continue;
+      const inv = (r.modIds || []).map(i => mods[i.toLowerCase()] ? modLink(mods[i.toLowerCase()]) : esc(i)).join(", ");
+      const text = [r.id, r.summary, r.rt, r.game, ...(r.modIds || []), ...(r.modIds || []).map(i => mods[i.toLowerCase()]?.name || "")].join(" ").toLowerCase();
+      if (q && !text.includes(q.replace(/^#/, ""))) continue;
+      shown++;
+      const label = r.issue ? `<a href="https://github.com/DrPeppere/rimthreaded-issues/issues/${encodeURIComponent(r.issue)}">GitHub #${esc(r.issue)}</a>` : `#${esc(r.id)}`;
+      html += `<tr id="report-${esc(r.id)}" class="${String(r.id) === hitId ? "hit" : ""}"><td class="num">${label}${r.repeats ? ` <span class="muted">(+${r.repeats} same)</span>` : ""}</td>` +
+        `<td>${pill(REPORT, r.status)}</td><td class="hide-sm">${esc(r.date)}</td><td class="hide-sm">${esc(r.rt)}</td><td class="hide-sm">${esc(r.game)}</td><td class="hide-sm">${esc(r.mods)}</td>` +
+        `<td class="sum">${esc(r.summary) || '<span class="muted">(not read yet)</span>'}</td><td>${inv}</td><td class="hide-sm">${esc(r.build)}</td></tr>`;
+    }
+    if (!shown) html += `<tr><td colspan="9" class="muted">No reports match.</td></tr>`;
+    $("count").textContent = `${shown} of ${db.reports.length} reports. Find your report by the number the game showed after sending.`;
+  } else {
+    html = `<thead><tr><th>Mod</th><th>Status</th><th class="hide-sm">packageId</th><th>What</th><th class="hide-sm">Since</th><th>Reports</th></tr></thead><tbody>`;
+    for (const m of db.mods) {
+      if (filter && m.status !== filter) continue;
+      if (q && ![m.name, m.id, m.note].join(" ").toLowerCase().includes(q)) continue;
+      shown++;
+      const reps = (m.reports || []).map(x => `<a href="#report-${encodeURIComponent(x)}">#${esc(x)}</a>`).join(", ");
+      html += `<tr><td>${modLink(m)}</td><td>${pill(MOD, m.status)}</td><td class="hide-sm"><code>${esc(m.id)}</code></td><td class="sum">${esc(m.note)}</td><td class="hide-sm">${esc(m.since)}</td><td>${reps}</td></tr>`;
+    }
+    if (!shown) html += `<tr><td colspan="6" class="muted">No mods match.</td></tr>`;
+    $("count").textContent = `${shown} of ${db.mods.length} mods. A mod that is not listed has not shown a problem so far.`;
+  }
+  $("tbl").innerHTML = html + "</tbody>";
+  if (hitId && view === "reports") { const el = document.getElementById("report-" + hitId); if (el) el.scrollIntoView({ block: "center" }); }
+}
+
+function setView(v) {
+  view = v; filter = null;
+  $("tab-reports").setAttribute("aria-selected", v === "reports");
+  $("tab-mods").setAttribute("aria-selected", v === "mods");
+  render();
+}
+$("tab-reports").onclick = () => setView("reports");
+$("tab-mods").onclick = () => setView("mods");
+$("q").oninput = render;
+
+function readHash() {
+  const h = location.hash.slice(1);
+  const m = h.match(/^report-(\w+)$/);
+  if (m) { hitId = m[1]; setView("reports"); }
+  else if (h === "mods" || h === "compatibility") setView("mods");
+}
+window.addEventListener("hashchange", readHash);
+
+async function load() {
+  const urls = ["data/db.json", "https://raw.githubusercontent.com/DrPeppere/rimthreaded-issues/main/data/db.json"];
+  for (const u of urls) {
+    try {
+      const r = await fetch(u + "?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) continue;
+      db = await r.json();
+      $("foot").innerHTML = `Updated ${esc(db.updated || "")}. Same data as <a href="https://github.com/DrPeppere/rimthreaded-issues/blob/main/REPORTS.md">REPORTS.md</a> and <a href="https://github.com/DrPeppere/rimthreaded-issues/blob/main/COMPATIBILITY.md">COMPATIBILITY.md</a>. Reports are anonymous; logs and saves stay private.`;
+      render(); readHash(); return;
+    } catch (e) { }
+  }
+  $("foot").textContent = "Could not load the data. The same lists are in REPORTS.md and COMPATIBILITY.md in the repository.";
+}
+load();
+</script>
+</body>
+</html>
