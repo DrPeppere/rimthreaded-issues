@@ -36,8 +36,8 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
-| [Dynamic Trade Interface](https://steamcommunity.com/sharedfiles/filedetails/?id=3020706506) | `zeracronius.dynamictradeinterface` | Reported on Steam: blank trade screen instead of the trade menu (with this or Trade UI Revised). Testing 2026-11-28 |  |  |
-| [Trade UI Revised](https://steamcommunity.com/sharedfiles/filedetails/?id=2683622537) | `hobtook.tradeui` | Reported on Steam: blank trade screen instead of the trade menu (with this or Dynamic Trade Interface). Testing 2026-11-28 |  |  |
+| [Dynamic Trade Interface](https://steamcommunity.com/sharedfiles/filedetails/?id=3020706506) | `zeracronius.dynamictradeinterface` | Reported: blank trade screen. Test 2026-11-28: its trade window opens and works the same with and without RimThreaded, no errors. Second check (draw count) running |  |  |
+| [Trade UI Revised](https://steamcommunity.com/sharedfiles/filedetails/?id=2683622537) | `hobtook.tradeui` | Reported: blank trade screen. Test 2026-11-28: trade window opens and works the same with and without RimThreaded, no errors. Second check (draw count) running |  |  |
 
 ## 🟢 Patched (35)
 
@@ -79,4 +79,4 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
-_Updated 2026-11-29 03:37 UTC._
+_Updated 2026-11-29 03:46 UTC._

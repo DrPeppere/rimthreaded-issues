@@ -182,7 +182,7 @@
    "id": "zeracronius.dynamictradeinterface",
    "name": "Dynamic Trade Interface",
    "status": "investigating",
-   "note": "Reported on Steam: blank trade screen instead of the trade menu (with this or Trade UI Revised). Testing 2026-11-28",
+   "note": "Reported: blank trade screen. Test 2026-11-28: its trade window opens and works the same with and without RimThreaded, no errors. Second check (draw count) running",
    "since": "",
    "reports": [],
    "fixes": [],
@@ -192,7 +192,7 @@
    "id": "hobtook.tradeui",
    "name": "Trade UI Revised",
    "status": "investigating",
-   "note": "Reported on Steam: blank trade screen instead of the trade menu (with this or Dynamic Trade Interface). Testing 2026-11-28",
+   "note": "Reported: blank trade screen. Test 2026-11-28: trade window opens and works the same with and without RimThreaded, no errors. Second check (draw count) running",
    "since": "",
    "reports": [],
    "fixes": [],
@@ -649,5 +649,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-29 03:37 UTC"
+ "updated": "2026-11-29 03:46 UTC"
 }
