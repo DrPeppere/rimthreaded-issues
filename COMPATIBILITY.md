@@ -64,7 +64,7 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Vanilla Factions Expanded - Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2938820380) | `OskarPotocki.VFE.Empire` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Vanilla Factions Expanded - Insectoids 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3309003431) | `OskarPotocki.VFE.Insectoid2` | 1 fix inside RimThreaded (off switch: -rtmodfix:Vfei2WallDestroy=off) | 2026-11 |  |
 | [Vanilla Factions Expanded - Tribals](https://steamcommunity.com/sharedfiles/filedetails/?id=3079786283) | `OskarPotocki.VFE.Tribals` | 1 fix inside RimThreaded (off switch: -rtmodfix:VfeTribalsNoUi=off) | 2026-11 |  |
-| [Vanilla Furniture Expanded](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Furniture+Expanded) | `oskarpotocki.vanillafurnitureexpanded` | Sitting at furniture that faces a direction (ExtendedSitFacing) could error when the joy job ended in the same tick its sound played; this is the mod's own timing, which RimThreaded now guards. | m212 |  |
+| [Vanilla Furniture Expanded](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Furniture+Expanded) | `VanillaExpanded.VFECore` | Sitting at furniture that faces a direction (ExtendedSitFacing) could error when the joy job ended in the same tick its sound played; this is the mod's own timing, which RimThreaded now guards. | m212 |  |
 | [Vanilla Memes Expanded](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Memes+Expanded) | `VanillaExpanded.VMemesE` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Vanilla Psycasts Expanded](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Psycasts+Expanded) | `VanillaExpanded.VPsycastsE` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Vanilla Races Expanded - Archon](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Races+Expanded+-+Archon) | `vanillaracesexpanded.archon` | 1 fix inside RimThreaded (off switch: -rtmodfix:TranscendentDoubleWeapon=off) | 2026-11 |  |
@@ -75,4 +75,4 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
-_Updated 2026-11-29 07:09 UTC._
+_Updated 2026-11-29 07:10 UTC._

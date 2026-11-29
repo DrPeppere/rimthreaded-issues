@@ -534,7 +534,7 @@
    "workshop": "3079786283"
   },
   {
-   "id": "oskarpotocki.vanillafurnitureexpanded",
+   "id": "VanillaExpanded.VFECore",
    "name": "Vanilla Furniture Expanded",
    "status": "patched",
    "note": "Sitting at furniture that faces a direction (ExtendedSitFacing) could error when the joy job ended in the same tick its sound played; this is the mod's own timing, which RimThreaded now guards.",
@@ -663,5 +663,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-29 07:09 UTC"
+ "updated": "2026-11-29 07:10 UTC"
 }
