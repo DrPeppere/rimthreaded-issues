@@ -182,7 +182,7 @@
    "id": "m00nl1ght.WorldTechLevel",
    "name": "World Tech Level",
    "status": "investigating",
-   "note": "Does not load with RimThreaded: its patch on pawn backstory generation finds the game code already changed by RimThreaded. A general fix (RimThreaded changes such methods after every other mod) is being written.",
+   "note": "Fixed in RimThreaded (it now changes shared game code after every other mod's patches); tested on a 1,500-mod list. The fix ships with the next update.",
    "since": "",
    "reports": [],
    "fixes": [],
@@ -673,5 +673,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-29 09:47 UTC"
+ "updated": "2026-11-29 14:40 UTC"
 }

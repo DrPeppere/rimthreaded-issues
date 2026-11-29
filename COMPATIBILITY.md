@@ -36,7 +36,7 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
-| [World Tech Level](https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030) | `m00nl1ght.WorldTechLevel` | Does not load with RimThreaded: its patch on pawn backstory generation finds the game code already changed by RimThreaded. A general fix (RimThreaded changes such methods after every other mod) is being written. |  |  |
+| [World Tech Level](https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030) | `m00nl1ght.WorldTechLevel` | Fixed in RimThreaded (it now changes shared game code after every other mod's patches); tested on a 1,500-mod list. The fix ships with the next update. |  |  |
 
 ## 🟢 Patched (38)
 
@@ -81,4 +81,4 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
-_Updated 2026-11-29 09:47 UTC._
+_Updated 2026-11-29 14:40 UTC._
