@@ -182,7 +182,7 @@
    "id": "zeracronius.dynamictradeinterface",
    "name": "Dynamic Trade Interface",
    "status": "investigating",
-   "note": "Reported: blank trade screen. Test 2026-11-28: its trade window opens and works the same with and without RimThreaded, no errors. Second check (draw count) running",
+   "note": "Found: orbital trades (opened from the comms console) showed a blank trade screen with RimThreaded. A colonist's comms job runs on a worker thread, and the trade window opened from there could not set itself up. Fixed in RimThreaded (windows are now always opened on the main thread); ships with the next update after m211.",
    "since": "",
    "reports": [],
    "fixes": [],
@@ -192,7 +192,7 @@
    "id": "hobtook.tradeui",
    "name": "Trade UI Revised",
    "status": "investigating",
-   "note": "Reported: blank trade screen. Test 2026-11-28: trade window opens and works the same with and without RimThreaded, no errors. Second check (draw count) running",
+   "note": "Works with RimThreaded on its own (tested 2026-11-28: comms console and direct trades). The blank trade screen reported with it comes from Dynamic Trade Interface when both are loaded; that fix ships with the next update after m211.",
    "since": "",
    "reports": [],
    "fixes": [],
@@ -649,5 +649,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-29 03:46 UTC"
+ "updated": "2026-11-29 06:06 UTC"
 }

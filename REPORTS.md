@@ -18,4 +18,4 @@ Patched and incompatible mods are collected in [COMPATIBILITY.md](COMPATIBILITY.
 |---|---|---|---|---|---|---|---|---|
 | <a id="report-4"></a>**4** | 🔴 Incompatible | 2026-11-28 | 2.7.2.0 | 1.7.5005 | 15 | Pawn jobs broke ('tried to get CurToil'), game unplayable. Cause: Butter++ takes over the game's tick list. Butter++ is now marked incompatible; turn it off when using RimThreaded. | [Butter++](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Butter%2B%2B) | m210 |
 
-_Updated 2026-11-29 03:46 UTC._
+_Updated 2026-11-29 06:06 UTC._
