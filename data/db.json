@@ -1,0 +1,653 @@
+{
+ "reports": [
+  {
+   "id": 4,
+   "status": "incompatible",
+   "date": "2026-11-28",
+   "rt": "2.7.2.0",
+   "game": "1.7.5005",
+   "mods": 15,
+   "summary": "Pawn jobs broke ('tried to get CurToil'), game unplayable. Cause: Butter++ takes over the game's tick list. Butter++ is now marked incompatible; turn it off when using RimThreaded.",
+   "modIds": [
+    "olli.butterplusplus"
+   ],
+   "build": "m210",
+   "repeats": 1
+  }
+ ],
+ "mods": [
+  {
+   "id": "biomesteam.biomesislands",
+   "name": "Biomes! Islands",
+   "status": "incompatible",
+   "note": "On the original RimThreaded's list (2021); newest version is for 1.5",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": ""
+  },
+  {
+   "id": "olli.butterplusplus",
+   "name": "Butter++",
+   "status": "incompatible",
+   "note": "Takes over the game's tick list, so pawn jobs break ('tried to get CurToil'). Turn it off when using RimThreaded",
+   "since": "m210",
+   "reports": [
+    4
+   ],
+   "fixes": [],
+   "workshop": ""
+  },
+  {
+   "id": "jecrell.doorsexpanded",
+   "name": "Doors Expanded",
+   "status": "incompatible",
+   "note": "On the original RimThreaded's list (2021), not retested yet",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "3532342422"
+  },
+  {
+   "id": "qarsoonmeel.dreamersdream",
+   "name": "Dreamer's Dream",
+   "status": "incompatible",
+   "note": "On the original RimThreaded's list (2021), not retested yet",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "3584984139"
+  },
+  {
+   "id": "Peren.IsoRimProjectZ",
+   "name": "IsoRim Project Z",
+   "status": "incompatible",
+   "note": "Its region search breaks map generation ('Region is already closed', then a crash)",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": ""
+  },
+  {
+   "id": "rwmt.Multiplayer",
+   "name": "Multiplayer",
+   "status": "incompatible",
+   "note": "Needs a game that runs on one thread in a fixed order",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": ""
+  },
+  {
+   "id": "tachyonite.pawnmorpherpublic",
+   "name": "Pawnmorpher",
+   "status": "incompatible",
+   "note": "On the original RimThreaded's list (2021), not retested yet",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "1786466855"
+  },
+  {
+   "id": "zetrith.prepatcher",
+   "name": "Prepatcher",
+   "status": "incompatible",
+   "note": "Rewrites the game's code at load, which RimThreaded also does",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": ""
+  },
+  {
+   "id": "mlie.prisonerarena",
+   "name": "Prisoner Arena",
+   "status": "incompatible",
+   "note": "On the original RimThreaded's list (2021), not retested yet",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "2022581505"
+  },
+  {
+   "id": "majorhoff.rimthreaded",
+   "name": "RimThreaded (the original)",
+   "status": "incompatible",
+   "note": "This is a newer version of RimThreaded: use one or the other, not both",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": ""
+  },
+  {
+   "id": "vexedtrees980.rimuhiversi",
+   "name": "RimUhiversi",
+   "status": "incompatible",
+   "note": "On the original RimThreaded's list (2021); no current version",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": ""
+  },
+  {
+   "id": "krkr.rocketman",
+   "name": "RocketMan",
+   "status": "incompatible",
+   "note": "Takes over pawn ticking and caching itself (RimThreaded has its own)",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": ""
+  },
+  {
+   "id": "pyrce.terrain.movement.modkit",
+   "name": "Terrain Movement Modkit",
+   "status": "incompatible",
+   "note": "On the original RimThreaded's list (2021); newest version is for 1.4",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": ""
+  },
+  {
+   "id": "dame.timecontrol",
+   "name": "Time Control",
+   "status": "incompatible",
+   "note": "Changes the game's tick loop",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": ""
+  },
+  {
+   "id": "ryder.turnitonoff",
+   "name": "Turn It On and Off",
+   "status": "incompatible",
+   "note": "On the original RimThreaded's list (2021), not retested yet",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "2007163386"
+  },
+  {
+   "id": "Owlchemist.Windows",
+   "name": "Windows",
+   "status": "incompatible",
+   "note": "On the original RimThreaded's list (2021); newest version is for 1.4",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": ""
+  },
+  {
+   "id": "zeracronius.dynamictradeinterface",
+   "name": "Dynamic Trade Interface",
+   "status": "investigating",
+   "note": "Reported on Steam: blank trade screen instead of the trade menu (with this or Trade UI Revised). Testing 2026-11-28",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "3020706506"
+  },
+  {
+   "id": "hobtook.tradeui",
+   "name": "Trade UI Revised",
+   "status": "investigating",
+   "note": "Reported on Steam: blank trade screen instead of the trade menu (with this or Dynamic Trade Interface). Testing 2026-11-28",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "2683622537"
+  },
+  {
+   "id": "brrainz.achtung",
+   "name": "Achtung!",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:AchtungCleanRoomReport=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "AchtungCleanRoomReport"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "adaptive.storage.framework",
+   "name": "Adaptive Storage Framework",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:AsfGuiOverlayList=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "AsfGuiOverlayList"
+   ],
+   "workshop": "3033901359"
+  },
+  {
+   "id": "sarg.alphaanimals",
+   "name": "Alpha Animals",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:VefDigForbidCorpse=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "VefDigForbidCorpse"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "sarg.alphagenes",
+   "name": "Alpha Genes",
+   "status": "patched",
+   "note": "2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "AlphaGenesAbilityGuard",
+    "AlphaGenesDeathDowned"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "Sarg.AlphaMemes",
+   "name": "Alpha Memes",
+   "status": "patched",
+   "note": "2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "AlphaMemesNullMap",
+    "WorldGenNoPlayerFaction"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "void.charactereditor",
+   "name": "Character Editor",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:CharacterEditorIcon=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "CharacterEditorIcon"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "CETeam.CombatExtended",
+   "name": "Combat Extended",
+   "status": "patched",
+   "note": "5 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "CeReloadTurretLoad",
+    "CeTacticalManagerDead",
+    "CeCollideQuiet",
+    "OneUseWeaponDrop",
+    "CeParryLock"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "Dubwise.DubsBadHygiene",
+   "name": "Dubs Bad Hygiene",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:DbhBedpanReserve=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "DbhBedpanReserve"
+   ],
+   "workshop": "836308268"
+  },
+  {
+   "id": "MemeGoddess.GiddyUp",
+   "name": "Giddy-Up 2",
+   "status": "patched",
+   "note": "3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "GiddyUpRequeuedHaul",
+    "GiddyUpAutoMountThrottle",
+    "WorldGenNoPlayerFaction"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "Grimworld.Framework",
+   "name": "GrimWorld 40,000 - Framework",
+   "status": "patched",
+   "note": "2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "GrimWorldShader",
+    "GrimWorldIndoorAlert"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "Orion.Hospitality",
+   "name": "Hospitality",
+   "status": "patched",
+   "note": "3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "HospitalityGuestRespawn",
+    "HospitalityVisitorWorldPawn",
+    "HospitalityGiveItems"
+   ],
+   "workshop": "753498552"
+  },
+  {
+   "id": "Adamas.HospitalityCasino",
+   "name": "Hospitality: Casino",
+   "status": "patched",
+   "note": "2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "CasinoSlotReel",
+    "CasinoVendingMachine"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "HaiLuan.IWBB",
+   "name": "I will be back",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:IwbbStaleCandidate=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "IwbbStaleCandidate"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "fridgeBaron.Immortals",
+   "name": "Immortals",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:ImmortalsSpawnedCorpseRez=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "ImmortalsSpawnedCorpseRez"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "sk.infusion",
+   "name": "Infusion 2",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:InfusionSoothed=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "InfusionSoothed"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "Phonicmas.RimDark.MankindsFinest",
+   "name": "Mankinds Finest",
+   "status": "patched",
+   "note": "3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "Genes40kKeptPermits",
+    "PsykerBreakDefer",
+    "WorldGenNoPlayerFaction"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "Mehni.PickUpAndHaul",
+   "name": "Pick Up And Haul",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:PuahStableSort=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "PuahStableSort"
+   ],
+   "workshop": "1279012058"
+  },
+  {
+   "id": "rimfridge.kv.rw",
+   "name": "RimFridge: Now with Shelves!",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:RimFridgeCacheLock=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "RimFridgeCacheLock"
+   ],
+   "workshop": "2898411376"
+  },
+  {
+   "id": "neronix17.shieldgenerators",
+   "name": "Shield Generators",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:CoolingPlugFast=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "CoolingPlugFast"
+   ],
+   "workshop": "2540563802"
+  },
+  {
+   "id": "dhultgren.smarterconstruction",
+   "name": "Smarter Construction",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:ScPositionCacheLock=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "ScPositionCacheLock"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "jpt.speakup",
+   "name": "SpeakUp",
+   "status": "patched",
+   "note": "3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "SpeakUpMissingContext",
+    "SpeakUpThreads",
+    "SpeakUpPawnRules"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "VanillaExpanded.VEE",
+   "name": "Vanilla Events Expanded",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:VeeCargoShipCopies=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "VeeCargoShipCopies"
+   ],
+   "workshop": "1938420742"
+  },
+  {
+   "id": "OskarPotocki.VanillaFactionsExpanded.Core",
+   "name": "Vanilla Expanded Framework",
+   "status": "patched",
+   "note": "5 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "VefDigForbidCorpse",
+    "MvcfDoubleTick",
+    "VefWeaponDropNoMap",
+    "MvcfVerbsCopyOnWrite",
+    "VefCapacityGear"
+   ],
+   "workshop": "2023507013"
+  },
+  {
+   "id": "OskarPotocki.VFE.Empire",
+   "name": "Vanilla Factions Expanded - Empire",
+   "status": "patched",
+   "note": "2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "SaveOrphanPawns",
+    "VfeeHonors"
+   ],
+   "workshop": "2938820380"
+  },
+  {
+   "id": "OskarPotocki.VFE.Insectoid2",
+   "name": "Vanilla Factions Expanded - Insectoids 2",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:Vfei2WallDestroy=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "Vfei2WallDestroy"
+   ],
+   "workshop": "3309003431"
+  },
+  {
+   "id": "OskarPotocki.VFE.Tribals",
+   "name": "Vanilla Factions Expanded - Tribals",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:VfeTribalsNoUi=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "VfeTribalsNoUi"
+   ],
+   "workshop": "3079786283"
+  },
+  {
+   "id": "VanillaExpanded.VMemesE",
+   "name": "Vanilla Memes Expanded",
+   "status": "patched",
+   "note": "2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "SaveOrphanPawns",
+    "VmeLeaderTracker"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "VanillaExpanded.VPsycastsE",
+   "name": "Vanilla Psycasts Expanded",
+   "status": "patched",
+   "note": "3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "VpeMindControlDead",
+    "VpeRadialCacheLock",
+    "VpeTeleportOddTargets"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "vanillaracesexpanded.archon",
+   "name": "Vanilla Races Expanded - Archon",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:TranscendentDoubleWeapon=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "TranscendentDoubleWeapon"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "vanillaracesexpanded.insector",
+   "name": "Vanilla Races Expanded - Insector",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "Harmony3Binding"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "vanillaexpanded.skills",
+   "name": "Vanilla Skills Expanded",
+   "status": "patched",
+   "note": "2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "SkillDecay",
+    "VseExpertise"
+   ],
+   "workshop": "3400246558"
+  },
+  {
+   "id": "VanillaExpanded.VanillaSocialInteractionsExpanded",
+   "name": "Vanilla Social Interactions Expanded",
+   "status": "patched",
+   "note": "4 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "VsieTraitList",
+    "VsieMealChairRoot",
+    "VsieMealChairReserve",
+    "VsieBestFriendGone"
+   ],
+   "workshop": "2439736083"
+  },
+  {
+   "id": "VanillaExpanded.VanillaTraitsExpanded",
+   "name": "Vanilla Traits Expanded",
+   "status": "patched",
+   "note": "3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "SaveOrphanPawns",
+    "SkillDecay",
+    "VteKleptoOffMap"
+   ],
+   "workshop": "2296404655"
+  },
+  {
+   "id": "azravos.worldpresets",
+   "name": "World Presets",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "Harmony3Binding"
+   ],
+   "workshop": ""
+  },
+  {
+   "id": "niz.xenomorphtype",
+   "name": "Xenomorphtype",
+   "status": "patched",
+   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off)",
+   "since": "2026-11",
+   "reports": [],
+   "fixes": [
+    "XmtDrawPosDriver"
+   ],
+   "workshop": "3596077324"
+  }
+ ],
+ "updated": "2026-11-29 03:29 UTC"
+}

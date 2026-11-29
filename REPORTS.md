@@ -1,0 +1,21 @@
+# Bug report board
+
+Every report sent from the game (**Options > Mod settings > RimThreaded Overclocked > Report a problem**) gets a row here. The game tells you your report number after sending. Find it below to see where it stands.
+
+| Color | Meaning |
+|---|---|
+| 🟡 Unread | landed, not looked at yet |
+| 🟠 Looking into it | read, cause not found yet |
+| 🟢 Patched | fixed in RimThreaded |
+| 🔴 Incompatible | a mod that cannot be used with RimThreaded |
+| ⚪ Not RimThreaded | also happens without RimThreaded (another mod's own bug, or vanilla) |
+
+Reports are anonymous. This page only shows the number, date, versions, how many mods were active, the mods involved and a short summary. Logs and saves stay private.
+
+Patched and incompatible mods are collected in [COMPATIBILITY.md](COMPATIBILITY.md).
+
+| Report | Status | Date | RimThreaded | RimWorld | Mods | Summary | Mods involved | Fixed in |
+|---|---|---|---|---|---|---|---|---|
+| <a id="report-4"></a>**4** (+1 same) | 🔴 Incompatible | 2026-11-28 | 2.7.2.0 | 1.7.5005 | 15 | Pawn jobs broke ('tried to get CurToil'), game unplayable. Cause: Butter++ takes over the game's tick list. Butter++ is now marked incompatible; turn it off when using RimThreaded. | [Butter++](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Butter%2B%2B) | m210 |
+
+_Updated 2026-11-29 03:29 UTC._

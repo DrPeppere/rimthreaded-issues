@@ -1,0 +1,82 @@
+# Mod compatibility
+
+Mods tested or reported with RimThreaded Overclocked (RimWorld 1.7). Inspired by Combat Extended's list of supported mods.
+
+| Color | Meaning |
+|---|---|
+| 🟢 Patched | works: RimThreaded fixes its problems itself (each fix has its own off switch) |
+| 🔴 Incompatible | do not use together with RimThreaded |
+| 🟡 Being checked | reported, being tested |
+| ⚪ Not RimThreaded | has a problem of its own on 1.7, also without RimThreaded |
+
+A mod that is not listed has not shown a problem so far (RimThreaded is tested with over 1,300 mods). Found one? Send a report from the game; it shows up on the [report board](REPORTS.md).
+
+## 🔴 Incompatible (16)
+
+| Mod | packageId | What | Since | Reports |
+|---|---|---|---|---|
+| [Biomes! Islands](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Biomes%21+Islands) | `biomesteam.biomesislands` | On the original RimThreaded's list (2021); newest version is for 1.5 |  |  |
+| [Butter++](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Butter%2B%2B) | `olli.butterplusplus` | Takes over the game's tick list, so pawn jobs break ('tried to get CurToil'). Turn it off when using RimThreaded | m210 | [#4](REPORTS.md#report-4) |
+| [Doors Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3532342422) | `jecrell.doorsexpanded` | On the original RimThreaded's list (2021), not retested yet |  |  |
+| [Dreamer's Dream](https://steamcommunity.com/sharedfiles/filedetails/?id=3584984139) | `qarsoonmeel.dreamersdream` | On the original RimThreaded's list (2021), not retested yet |  |  |
+| [IsoRim Project Z](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=IsoRim+Project+Z) | `Peren.IsoRimProjectZ` | Its region search breaks map generation ('Region is already closed', then a crash) |  |  |
+| [Multiplayer](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Multiplayer) | `rwmt.Multiplayer` | Needs a game that runs on one thread in a fixed order |  |  |
+| [Pawnmorpher](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855) | `tachyonite.pawnmorpherpublic` | On the original RimThreaded's list (2021), not retested yet |  |  |
+| [Prepatcher](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Prepatcher) | `zetrith.prepatcher` | Rewrites the game's code at load, which RimThreaded also does |  |  |
+| [Prisoner Arena](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505) | `mlie.prisonerarena` | On the original RimThreaded's list (2021), not retested yet |  |  |
+| [RimThreaded (the original)](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=RimThreaded+%28the+original%29) | `majorhoff.rimthreaded` | This is a newer version of RimThreaded: use one or the other, not both |  |  |
+| [RimUhiversi](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=RimUhiversi) | `vexedtrees980.rimuhiversi` | On the original RimThreaded's list (2021); no current version |  |  |
+| [RocketMan](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=RocketMan) | `krkr.rocketman` | Takes over pawn ticking and caching itself (RimThreaded has its own) |  |  |
+| [Terrain Movement Modkit](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Terrain+Movement+Modkit) | `pyrce.terrain.movement.modkit` | On the original RimThreaded's list (2021); newest version is for 1.4 |  |  |
+| [Time Control](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Time+Control) | `dame.timecontrol` | Changes the game's tick loop |  |  |
+| [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386) | `ryder.turnitonoff` | On the original RimThreaded's list (2021), not retested yet |  |  |
+| [Windows](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Windows) | `Owlchemist.Windows` | On the original RimThreaded's list (2021); newest version is for 1.4 |  |  |
+
+## 🟡 Being checked (2)
+
+| Mod | packageId | What | Since | Reports |
+|---|---|---|---|---|
+| [Dynamic Trade Interface](https://steamcommunity.com/sharedfiles/filedetails/?id=3020706506) | `zeracronius.dynamictradeinterface` | Reported on Steam: blank trade screen instead of the trade menu (with this or Trade UI Revised). Testing 2026-11-28 |  |  |
+| [Trade UI Revised](https://steamcommunity.com/sharedfiles/filedetails/?id=2683622537) | `hobtook.tradeui` | Reported on Steam: blank trade screen instead of the trade menu (with this or Dynamic Trade Interface). Testing 2026-11-28 |  |  |
+
+## 🟢 Patched (35)
+
+| Mod | packageId | What | Since | Reports |
+|---|---|---|---|---|
+| [Achtung!](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Achtung%21) | `brrainz.achtung` | 1 fix inside RimThreaded (off switch: -rtmodfix:AchtungCleanRoomReport=off) | 2026-11 |  |
+| [Adaptive Storage Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3033901359) | `adaptive.storage.framework` | 1 fix inside RimThreaded (off switch: -rtmodfix:AsfGuiOverlayList=off) | 2026-11 |  |
+| [Alpha Animals](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Alpha+Animals) | `sarg.alphaanimals` | 1 fix inside RimThreaded (off switch: -rtmodfix:VefDigForbidCorpse=off) | 2026-11 |  |
+| [Alpha Genes](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Alpha+Genes) | `sarg.alphagenes` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Alpha Memes](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Alpha+Memes) | `Sarg.AlphaMemes` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Character Editor](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Character+Editor) | `void.charactereditor` | 1 fix inside RimThreaded (off switch: -rtmodfix:CharacterEditorIcon=off) | 2026-11 |  |
+| [Combat Extended](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Combat+Extended) | `CETeam.CombatExtended` | 5 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) | `Dubwise.DubsBadHygiene` | 1 fix inside RimThreaded (off switch: -rtmodfix:DbhBedpanReserve=off) | 2026-11 |  |
+| [Giddy-Up 2](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Giddy-Up+2) | `MemeGoddess.GiddyUp` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [GrimWorld 40,000 - Framework](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=GrimWorld+40%2C000+-+Framework) | `Grimworld.Framework` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552) | `Orion.Hospitality` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Hospitality: Casino](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Hospitality%3A+Casino) | `Adamas.HospitalityCasino` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [I will be back](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=I+will+be+back) | `HaiLuan.IWBB` | 1 fix inside RimThreaded (off switch: -rtmodfix:IwbbStaleCandidate=off) | 2026-11 |  |
+| [Immortals](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Immortals) | `fridgeBaron.Immortals` | 1 fix inside RimThreaded (off switch: -rtmodfix:ImmortalsSpawnedCorpseRez=off) | 2026-11 |  |
+| [Infusion 2](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Infusion+2) | `sk.infusion` | 1 fix inside RimThreaded (off switch: -rtmodfix:InfusionSoothed=off) | 2026-11 |  |
+| [Mankinds Finest](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Mankinds+Finest) | `Phonicmas.RimDark.MankindsFinest` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Pick Up And Haul](https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058) | `Mehni.PickUpAndHaul` | 1 fix inside RimThreaded (off switch: -rtmodfix:PuahStableSort=off) | 2026-11 |  |
+| [RimFridge: Now with Shelves!](https://steamcommunity.com/sharedfiles/filedetails/?id=2898411376) | `rimfridge.kv.rw` | 1 fix inside RimThreaded (off switch: -rtmodfix:RimFridgeCacheLock=off) | 2026-11 |  |
+| [Shield Generators](https://steamcommunity.com/sharedfiles/filedetails/?id=2540563802) | `neronix17.shieldgenerators` | 1 fix inside RimThreaded (off switch: -rtmodfix:CoolingPlugFast=off) | 2026-11 |  |
+| [Smarter Construction](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Smarter+Construction) | `dhultgren.smarterconstruction` | 1 fix inside RimThreaded (off switch: -rtmodfix:ScPositionCacheLock=off) | 2026-11 |  |
+| [SpeakUp](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=SpeakUp) | `jpt.speakup` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Vanilla Events Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742) | `VanillaExpanded.VEE` | 1 fix inside RimThreaded (off switch: -rtmodfix:VeeCargoShipCopies=off) | 2026-11 |  |
+| [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013) | `OskarPotocki.VanillaFactionsExpanded.Core` | 5 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Vanilla Factions Expanded - Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2938820380) | `OskarPotocki.VFE.Empire` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Vanilla Factions Expanded - Insectoids 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3309003431) | `OskarPotocki.VFE.Insectoid2` | 1 fix inside RimThreaded (off switch: -rtmodfix:Vfei2WallDestroy=off) | 2026-11 |  |
+| [Vanilla Factions Expanded - Tribals](https://steamcommunity.com/sharedfiles/filedetails/?id=3079786283) | `OskarPotocki.VFE.Tribals` | 1 fix inside RimThreaded (off switch: -rtmodfix:VfeTribalsNoUi=off) | 2026-11 |  |
+| [Vanilla Memes Expanded](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Memes+Expanded) | `VanillaExpanded.VMemesE` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Vanilla Psycasts Expanded](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Psycasts+Expanded) | `VanillaExpanded.VPsycastsE` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Vanilla Races Expanded - Archon](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Races+Expanded+-+Archon) | `vanillaracesexpanded.archon` | 1 fix inside RimThreaded (off switch: -rtmodfix:TranscendentDoubleWeapon=off) | 2026-11 |  |
+| [Vanilla Races Expanded - Insector](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Races+Expanded+-+Insector) | `vanillaracesexpanded.insector` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
+| [Vanilla Skills Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3400246558) | `vanillaexpanded.skills` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083) | `VanillaExpanded.VanillaSocialInteractionsExpanded` | 4 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Vanilla Traits Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2296404655) | `VanillaExpanded.VanillaTraitsExpanded` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
+| [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
+
+_Updated 2026-11-29 03:29 UTC._
