@@ -48,6 +48,18 @@ code { font-size: 12.5px; color: var(--muted); word-break: break-all; }
 .num { font-weight: 700; white-space: nowrap; }
 .muted { color: var(--muted); }
 .count { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+.form { padding: 16px; display: flex; flex-direction: column; gap: 6px; max-width: 760px; }
+.form label { font-weight: 600; margin-top: 10px; }
+.form textarea, .form input:not([type=file]) { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; }
+.form input[type=file] { font: inherit; color: var(--muted); max-width: 100%; }
+.form .hint { margin: 0; color: var(--muted); font-size: 13px; }
+.form .req { color: var(--red); font-weight: 400; font-size: 12px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.two label { display: block; }
+.sendrow { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 14px; }
+.send { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 9px 18px; font: inherit; font-weight: 600; cursor: pointer; }
+.send:disabled { opacity: .6; cursor: default; }
+@media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
 footer { color: var(--muted); font-size: 13px; margin-top: 18px; }
 @media (max-width: 700px) {
   .hide-sm { display: none; }
@@ -60,19 +72,56 @@ footer { color: var(--muted); font-size: 13px; margin-top: 18px; }
   <h1>RimThreaded Overclocked</h1>
   <p class="sub">Bug report board and mod compatibility list for the RimWorld 1.7 multithreading mod
     (<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3847430588">Steam Workshop</a>).
-    Send a report in game: Options &gt; Mod settings &gt; RimThreaded Overclocked &gt; Report a problem.</p>
+    Found a problem? Use the <a href="#send">Report a problem</a> tab (no account needed), or in game:
+    Options &gt; Mod settings &gt; RimThreaded Overclocked &gt; Report a problem.</p>
 
   <div class="tabs" role="tablist">
     <button class="tab" role="tab" id="tab-reports" aria-selected="true">Reports</button>
     <button class="tab" role="tab" id="tab-mods" aria-selected="false">Mod compatibility</button>
+    <button class="tab" role="tab" id="tab-send" aria-selected="false">Report a problem</button>
   </div>
 
-  <div class="bar">
-    <input id="q" type="search" placeholder="Search: report number, mod name, packageId, text" aria-label="Search">
-    <div id="chips" class="bar" style="margin:0"></div>
+  <div id="listview">
+    <div class="bar">
+      <input id="q" type="search" placeholder="Search: report number, mod name, packageId, text" aria-label="Search">
+      <div id="chips" class="bar" style="margin:0"></div>
+    </div>
+    <p class="count" id="count"></p>
+    <div class="panel"><table id="tbl"></table></div>
   </div>
-  <p class="count" id="count"></p>
-  <div class="panel"><table id="tbl"></table></div>
+
+  <div id="sendview" hidden>
+    <form id="form" class="panel form" novalidate>
+      <p class="muted" style="margin-top:0">No account needed. It goes to the RimThreaded Overclocked developer (not Ludeon).
+        You get a report number right away and the report shows up on the board as yellow within a few minutes.
+        Logs and files stay private; the board only shows the number, versions, mod count and a short summary.</p>
+      <label for="f-what">What happened? <span class="req">required</span></label>
+      <textarea id="f-what" rows="5" maxlength="6000" placeholder="What you were doing, what went wrong (blank window, error, freeze, slow game...), and when it started"></textarea>
+      <div class="two">
+        <div><label for="f-rt">RimThreaded version</label>
+          <input id="f-rt" maxlength="40" placeholder="top of the mod settings, e.g. 2.7.2.0"></div>
+        <div><label for="f-game">RimWorld version</label>
+          <input id="f-game" maxlength="40" placeholder="bottom left of the main menu, e.g. 1.7.5021"></div>
+      </div>
+      <label>Your game log <span class="muted">(recommended)</span></label>
+      <p class="hint">Attach <code>Player.log</code> from <code>%USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios</code>
+        (paste that into the File Explorer address bar). Use <code>Player-prev.log</code> after a crash. Your Windows user name is removed before sending.</p>
+      <input id="f-log" type="file" accept=".log,.txt">
+      <label>Your mod list <span class="muted">(recommended)</span></label>
+      <p class="hint">Attach <code>ModsConfig.xml</code> from the <code>Config</code> folder next to <code>Player.log</code>, or paste the list below.</p>
+      <input id="f-mods" type="file" accept=".xml,.txt">
+      <textarea id="f-modtext" rows="3" maxlength="60000" placeholder="Or paste your mod list here"></textarea>
+      <label for="f-save">Link to your save <span class="muted">(optional, helps a lot)</span></label>
+      <p class="hint">Saves are too big to send here. Upload <code>Saves\&lt;name&gt;.rws</code> to Google Drive, OneDrive or Dropbox, set it to "anyone with the link", and paste the link.</p>
+      <input id="f-save" maxlength="400" placeholder="https://drive.google.com/...">
+      <label for="f-name">Name to credit you <span class="muted">(optional, not shown on the board)</span></label>
+      <input id="f-name" maxlength="40">
+      <div class="sendrow">
+        <button id="f-send" type="submit" class="send">Send report</button>
+        <span id="f-status" class="muted" role="status"></span>
+      </div>
+    </form>
+  </div>
   <footer id="foot">Loading...</footer>
 </div>
 <script>
@@ -148,10 +197,14 @@ function setView(v) {
   view = v; filter = null;
   $("tab-reports").setAttribute("aria-selected", v === "reports");
   $("tab-mods").setAttribute("aria-selected", v === "mods");
-  render();
+  $("tab-send").setAttribute("aria-selected", v === "send");
+  $("listview").hidden = v === "send";
+  $("sendview").hidden = v !== "send";
+  if (v !== "send") render();
 }
 $("tab-reports").onclick = () => setView("reports");
 $("tab-mods").onclick = () => setView("mods");
+$("tab-send").onclick = () => setView("send");
 $("q").oninput = render;
 
 function readHash() {
@@ -159,7 +212,80 @@ function readHash() {
   const m = h.match(/^report-(\w+)$/);
   if (m) { hitId = m[1]; setView("reports"); }
   else if (h === "mods" || h === "compatibility") setView("mods");
+  else if (h === "send" || h === "report") setView("send");
 }
+
+// ---- Report form: posts to the same relay the in-game button uses (no account; same limits per connection) ----
+const RELAY = "https://rimthreaded-report-relay.drpepper-rimthreaded.workers.dev/report";
+const MAX_LOG = 380 * 1024, MAX_MODS = 60 * 1024;
+function scrub(t) {
+  return String(t || "")
+    .replace(/([A-Za-z]:[\\\/]+(?:Users|Documents and Settings)[\\\/]+)[^\\\/\r\n"'<>|]+/gi, "$1<user>")
+    .replace(/(\/(?:home|Users)\/)[^\/\r\n"'<>]+/g, "$1<user>")
+    .replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g, "<email>");
+}
+function readFile(input) {
+  const f = input.files && input.files[0];
+  if (!f) return Promise.resolve(null);
+  return f.text().then(t => ({ name: f.name, text: t }));
+}
+function cutLog(t) {
+  if (t.length <= MAX_LOG) return t;
+  // keep the start (versions, mod loading) and the end (what happened last)
+  return t.slice(0, 80 * 1024) + "\n\n... (" + Math.round((t.length - MAX_LOG) / 1024) + " KB of the middle left out) ...\n\n" + t.slice(t.length - (MAX_LOG - 80 * 1024));
+}
+function modsFrom(t) {
+  const ids = [...t.matchAll(/<li>\s*([^<\s]+)\s*<\/li>/g)].map(m => m[1]);
+  const act = t.indexOf("<activeMods>");
+  if (act >= 0) {
+    const end = t.indexOf("</activeMods>", act);
+    const part = t.slice(act, end > 0 ? end : undefined);
+    const a = [...part.matchAll(/<li>\s*([^<\s]+)\s*<\/li>/g)].map(m => m[1]);
+    if (a.length) return a;
+  }
+  return ids.length ? ids : null;
+}
+$("form").onsubmit = async ev => {
+  ev.preventDefault();
+  const st = $("f-status"), btn = $("f-send");
+  const what = $("f-what").value.trim();
+  if (what.length < 10) { st.textContent = "Please write a few words about what happened."; $("f-what").focus(); return; }
+  btn.disabled = true; st.textContent = "Sending...";
+  try {
+    const log = await readFile($("f-log")), modsFile = await readFile($("f-mods"));
+    let mods = null, modCount = "";
+    if (modsFile) { const ids = modsFrom(modsFile.text); mods = ids ? ids.join("\n") : modsFile.text; if (ids) modCount = ids.length; }
+    const pasted = $("f-modtext").value.trim();
+    if (pasted) { mods = (mods ? mods + "\n" : "") + pasted; if (!modCount) modCount = pasted.split(/\r?\n/).filter(x => x.trim()).length; }
+    const rt = $("f-rt").value.trim(), game = $("f-game").value.trim(), save = $("f-save").value.trim();
+    const parts = [
+      "RimThreaded Overclocked report (sent from the web form on the report board)",
+      "RimThreaded version: " + (rt || "(not given)"),
+      "RimWorld version: " + (game || "(not given)"),
+      modCount ? modCount + " active mods" : "",
+      "", "== What happened ==", what,
+      save ? "\n== Save link ==\n" + save : "",
+      mods ? "\n== Mod list ==\n" + mods.slice(0, MAX_MODS) : "\n== Mod list ==\n(not given)",
+      log ? "\n== Game log (" + log.name + ") ==\n" + cutLog(log.text) : "\n== Game log ==\n(not given)"
+    ];
+    const report = scrub(parts.filter(x => x !== "").join("\n"));
+    const title = what.replace(/\s+/g, " ").slice(0, 100);
+    const r = await fetch(RELAY, { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name: scrub($("f-name").value.trim()), rt, game, title: "Web: " + title, report }) });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok && j.ok) {
+      const id = j.id && /^\d+$/.test(j.id) ? j.id : null;
+      st.innerHTML = id ? `Sent. Your report number is <b>${esc(id)}</b>. It shows up on the board as yellow within a few minutes: <a href="#report-${esc(id)}">report ${esc(id)}</a>. Thank you!`
+        : "Sent. Thank you!";
+      $("form").reset();
+    } else {
+      st.textContent = "Not sent: " + (j.error || ("error " + r.status)) + ".";
+    }
+  } catch (e) {
+    st.textContent = "Not sent: " + e.message + ". Please try again later.";
+  }
+  btn.disabled = false;
+};
 window.addEventListener("hashchange", readHash);
 
 async function load() {
