@@ -182,21 +182,11 @@
    "id": "Krkr.rule56",
    "name": "CAI 5000 - Advanced AI + Fog Of War (continued)",
    "status": "investigating",
-   "note": "Its job log has an error of its own that also happens without RimThreaded, but much more often with it. Looking for a fix on RimThreaded's side.",
+   "note": "Its job log failed with RimThreaded on: it reads a helper step RimThreaded added when replaying job changes. Fixed in RimThreaded (direct calls instead); being tested.",
    "since": "",
    "reports": [],
    "fixes": [],
    "workshop": "3673768803"
-  },
-  {
-   "id": "VanillaExpanded.VanillaTradingExpanded",
-   "name": "Vanilla Trading Expanded",
-   "status": "investigating",
-   "note": "Its market news can fail with an error only when RimThreaded is on (seen in a 1,500-mod test). Being fixed.",
-   "since": "",
-   "reports": [],
-   "fixes": [],
-   "workshop": "2785616901"
   },
   {
    "id": "m00nl1ght.WorldTechLevel",
@@ -207,6 +197,16 @@
    "reports": [],
    "fixes": [],
    "workshop": "3414187030"
+  },
+  {
+   "id": "VanillaExpanded.VanillaTradingExpanded",
+   "name": "Vanilla Trading Expanded",
+   "status": "notours",
+   "note": "Its market news can fail on a settlement that has no faction (likely made by another mod). Happens without RimThreaded too; not caused by RimThreaded.",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "2785616901"
   },
   {
    "id": "brrainz.achtung",
@@ -693,5 +693,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-29 15:14 UTC"
+ "updated": "2026-11-29 15:21 UTC"
 }
