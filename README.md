@@ -16,6 +16,10 @@ Bug reports and the mod compatibility list for **RimThreaded Overclocked**, the 
 
 ## How to report (no account needed)
 
+**Easiest, from any browser:** the [Report a problem form](https://drpeppere.github.io/rimthreaded-issues/#send). Describe what happened, attach your `Player.log` and `ModsConfig.xml` if you can, and paste a link to your save. You get a report number right away.
+
+**From the game:**
+
 1. In RimWorld: **Options > Mod settings > RimThreaded Overclocked > Report a problem**.
 2. Write what happened, keep the boxes you are happy to share (mod list, errors, PC specs), and click **Send**.
 3. The game tells you your report number. Within a few minutes it shows up on the [report board](REPORTS.md) as 🟡,
