@@ -32,10 +32,12 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386) | `ryder.turnitonoff` | On the original RimThreaded's list (2021), not retested yet |  |  |
 | [Windows](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Windows) | `Owlchemist.Windows` | On the original RimThreaded's list (2021); newest version is for 1.4 |  |  |
 
-## 🟡 Being checked (1)
+## 🟡 Being checked (3)
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
+| [CAI 5000 - Advanced AI + Fog Of War (continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3673768803) | `Krkr.rule56` | Its job log has an error of its own that also happens without RimThreaded, but much more often with it. Looking for a fix on RimThreaded's side. |  |  |
+| [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901) | `VanillaExpanded.VanillaTradingExpanded` | Its market news can fail with an error only when RimThreaded is on (seen in a 1,500-mod test). Being fixed. |  |  |
 | [World Tech Level](https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030) | `m00nl1ght.WorldTechLevel` | Fixed in RimThreaded (it now changes shared game code after every other mod's patches); tested on a 1,500-mod list. The fix ships with the next update. |  |  |
 
 ## 🟢 Patched (38)
@@ -81,4 +83,4 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
-_Updated 2026-11-29 14:40 UTC._
+_Updated 2026-11-29 15:14 UTC._

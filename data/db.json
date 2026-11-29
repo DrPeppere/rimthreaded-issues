@@ -179,6 +179,26 @@
    "workshop": ""
   },
   {
+   "id": "Krkr.rule56",
+   "name": "CAI 5000 - Advanced AI + Fog Of War (continued)",
+   "status": "investigating",
+   "note": "Its job log has an error of its own that also happens without RimThreaded, but much more often with it. Looking for a fix on RimThreaded's side.",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "3673768803"
+  },
+  {
+   "id": "VanillaExpanded.VanillaTradingExpanded",
+   "name": "Vanilla Trading Expanded",
+   "status": "investigating",
+   "note": "Its market news can fail with an error only when RimThreaded is on (seen in a 1,500-mod test). Being fixed.",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "2785616901"
+  },
+  {
    "id": "m00nl1ght.WorldTechLevel",
    "name": "World Tech Level",
    "status": "investigating",
@@ -673,5 +693,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-29 14:40 UTC"
+ "updated": "2026-11-29 15:14 UTC"
 }
