@@ -39,13 +39,7 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [CAI 5000 - Advanced AI + Fog Of War (continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3673768803) | `Krkr.rule56` | Its job log failed with RimThreaded on: it reads a helper step RimThreaded added when replaying job changes. Fixed in RimThreaded (direct calls instead); being tested. |  |  |
 | [World Tech Level](https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030) | `m00nl1ght.WorldTechLevel` | Fixed in RimThreaded (it now changes shared game code after every other mod's patches); tested on a 1,500-mod list. The fix ships with the next update. |  |  |
 
-## ⚪ Not RimThreaded (1)
-
-| Mod | packageId | What | Since | Reports |
-|---|---|---|---|---|
-| [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901) | `VanillaExpanded.VanillaTradingExpanded` | Its market news can fail on a settlement that has no faction (likely made by another mod). Happens without RimThreaded too; not caused by RimThreaded. |  |  |
-
-## 🟢 Patched (38)
+## 🟢 Patched (42)
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
@@ -66,6 +60,7 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Immortals](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Immortals) | `fridgeBaron.Immortals` | 1 fix inside RimThreaded (off switch: -rtmodfix:ImmortalsSpawnedCorpseRez=off) | 2026-11 |  |
 | [Infusion 2](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Infusion+2) | `sk.infusion` | 1 fix inside RimThreaded (off switch: -rtmodfix:InfusionSoothed=off) | 2026-11 |  |
 | [Mankinds Finest](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Mankinds+Finest) | `Phonicmas.RimDark.MankindsFinest` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Modern Social Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3740700588) | `astryl.ModernSocialTab` | Works. Faster with large colonies since m213. | m213 |  |
 | [Pick Up And Haul](https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058) | `Mehni.PickUpAndHaul` | 1 fix inside RimThreaded (off switch: -rtmodfix:PuahStableSort=off) | 2026-11 |  |
 | [RimFridge: Now with Shelves!](https://steamcommunity.com/sharedfiles/filedetails/?id=2898411376) | `rimfridge.kv.rw` | 1 fix inside RimThreaded (off switch: -rtmodfix:RimFridgeCacheLock=off) | 2026-11 |  |
 | [Shield Generators](https://steamcommunity.com/sharedfiles/filedetails/?id=2540563802) | `neronix17.shieldgenerators` | 1 fix inside RimThreaded (off switch: -rtmodfix:CoolingPlugFast=off) | 2026-11 |  |
@@ -80,12 +75,15 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Vanilla Furniture Expanded](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Furniture+Expanded) | `VanillaExpanded.VFECore` | Sitting at furniture that faces a direction (ExtendedSitFacing) could error when the joy job ended in the same tick its sound played; this is the mod's own timing, which RimThreaded now guards. | m212 |  |
 | [Vanilla Memes Expanded](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Memes+Expanded) | `VanillaExpanded.VMemesE` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Vanilla Psycasts Expanded](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Psycasts+Expanded) | `VanillaExpanded.VPsycastsE` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Vanilla Quests Expanded - Drone Factory](https://steamcommunity.com/sharedfiles/filedetails/?id=3733951755) | `vanillaquestsexpanded.dronefactory` | Works. Faster idle job search since m213. | m213 |  |
 | [Vanilla Races Expanded - Archon](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Races+Expanded+-+Archon) | `vanillaracesexpanded.archon` | 1 fix inside RimThreaded (off switch: -rtmodfix:TranscendentDoubleWeapon=off) | 2026-11 |  |
 | [Vanilla Races Expanded - Insector](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vanilla+Races+Expanded+-+Insector) | `vanillaracesexpanded.insector` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Vanilla Skills Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3400246558) | `vanillaexpanded.skills` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083) | `VanillaExpanded.VanillaSocialInteractionsExpanded` | 4 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901) | `VanillaExpanded.VanillaTradingExpanded` | Works. Settlement-news error worked around since m213. | m213 |  |
 | [Vanilla Traits Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2296404655) | `VanillaExpanded.VanillaTraitsExpanded` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [Vehicle Interior Framework](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vehicle+Interior+Framework) | `Chaotic.RVInterior` | Works. Faster idle job search since m213. | m213 |  |
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
-_Updated 2026-11-30 10:44 UTC._
+_Updated 2026-11-30 12:00 UTC._

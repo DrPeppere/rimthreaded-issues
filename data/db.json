@@ -211,16 +211,6 @@
    "workshop": "3414187030"
   },
   {
-   "id": "VanillaExpanded.VanillaTradingExpanded",
-   "name": "Vanilla Trading Expanded",
-   "status": "notours",
-   "note": "Its market news can fail on a settlement that has no faction (likely made by another mod). Happens without RimThreaded too; not caused by RimThreaded.",
-   "since": "",
-   "reports": [],
-   "fixes": [],
-   "workshop": "2785616901"
-  },
-  {
    "id": "brrainz.achtung",
    "name": "Achtung!",
    "status": "patched",
@@ -265,7 +255,8 @@
    "reports": [],
    "fixes": [
     "AlphaGenesAbilityGuard",
-    "AlphaGenesDeathDowned"
+    "AlphaGenesDeathDowned",
+    "m213: metal-giving job search skipped when no pawn needs metal (-rtmodfix:AlphaGenesMetalSkip=off)"
    ],
    "workshop": ""
   },
@@ -437,6 +428,18 @@
     "WorldGenNoPlayerFaction"
    ],
    "workshop": ""
+  },
+  {
+   "id": "astryl.ModernSocialTab",
+   "name": "Modern Social Tab",
+   "status": "patched",
+   "note": "Works. Faster with large colonies since m213.",
+   "since": "m213",
+   "reports": [],
+   "fixes": [
+    "m213: the hourly opinion-history pass is spread over a few ticks instead of one big pause (-rtmodfix:ModernSocialTabSpread=off)"
+   ],
+   "workshop": "3740700588"
   },
   {
    "id": "Mehni.PickUpAndHaul",
@@ -615,6 +618,18 @@
    "workshop": ""
   },
   {
+   "id": "vanillaquestsexpanded.dronefactory",
+   "name": "Vanilla Quests Expanded - Drone Factory",
+   "status": "patched",
+   "note": "Works. Faster idle job search since m213.",
+   "since": "m213",
+   "reports": [],
+   "fixes": [
+    "m213: drone reactivation search skipped when no drone is waiting (-rtmodfix:VqeDroneSkip=off)"
+   ],
+   "workshop": "3733951755"
+  },
+  {
    "id": "vanillaracesexpanded.archon",
    "name": "Vanilla Races Expanded - Archon",
    "status": "patched",
@@ -667,6 +682,18 @@
    "workshop": "2439736083"
   },
   {
+   "id": "VanillaExpanded.VanillaTradingExpanded",
+   "name": "Vanilla Trading Expanded",
+   "status": "patched",
+   "note": "Works. Settlement-news error worked around since m213.",
+   "since": "m213",
+   "reports": [],
+   "fixes": [
+    "m213: settlement news no longer stops on a settlement without a faction (a mod bug that also happens without RimThreaded; worked around inside RimThreaded, off switch -rtmodfix:VteSettlementNoFaction=off)"
+   ],
+   "workshop": "2785616901"
+  },
+  {
    "id": "VanillaExpanded.VanillaTraitsExpanded",
    "name": "Vanilla Traits Expanded",
    "status": "patched",
@@ -679,6 +706,18 @@
     "VteKleptoOffMap"
    ],
    "workshop": "2296404655"
+  },
+  {
+   "id": "Chaotic.RVInterior",
+   "name": "Vehicle Interior Framework",
+   "status": "patched",
+   "note": "Works. Faster idle job search since m213.",
+   "since": "m213",
+   "reports": [],
+   "fixes": [
+    "m213: portal hauling search skipped when there is nothing to load (-rtmodfix:VifPortalSkip=off)"
+   ],
+   "workshop": ""
   },
   {
    "id": "azravos.worldpresets",
@@ -705,5 +744,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-30 10:44 UTC"
+ "updated": "2026-11-30 12:00 UTC"
 }
