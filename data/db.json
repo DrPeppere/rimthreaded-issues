@@ -1,6 +1,18 @@
 {
  "reports": [
   {
+   "id": 6,
+   "status": "unread",
+   "date": "2026-11-30",
+   "rt": "2.7.2.0",
+   "game": "1.7.5021",
+   "mods": 384,
+   "summary": "",
+   "modIds": [],
+   "build": "",
+   "repeats": 0
+  },
+  {
    "id": 4,
    "status": "incompatible",
    "date": "2026-11-28",
@@ -693,5 +705,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-29 15:21 UTC"
+ "updated": "2026-11-30 10:41 UTC"
 }
