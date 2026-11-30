@@ -39,7 +39,7 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [CAI 5000 - Advanced AI + Fog Of War (continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3673768803) | `Krkr.rule56` | Its job log failed with RimThreaded on: it reads a helper step RimThreaded added when replaying job changes. Fixed in RimThreaded (direct calls instead); being tested. |  |  |
 | [World Tech Level](https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030) | `m00nl1ght.WorldTechLevel` | Fixed in RimThreaded (it now changes shared game code after every other mod's patches); tested on a 1,500-mod list. The fix ships with the next update. |  |  |
 
-## 🟢 Patched (42)
+## 🟢 Patched (43)
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
@@ -62,6 +62,7 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Mankinds Finest](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Mankinds+Finest) | `Phonicmas.RimDark.MankindsFinest` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Modern Social Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3740700588) | `astryl.ModernSocialTab` | Works. Faster with large colonies since m213. | m213 |  |
 | [Pick Up And Haul](https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058) | `Mehni.PickUpAndHaul` | 1 fix inside RimThreaded (off switch: -rtmodfix:PuahStableSort=off) | 2026-11 |  |
+| [Resource Readout+](https://steamcommunity.com/sharedfiles/filedetails/?id=3844147232) | `cruesoe.resourcereadoutplus` |  | m214 |  |
 | [RimFridge: Now with Shelves!](https://steamcommunity.com/sharedfiles/filedetails/?id=2898411376) | `rimfridge.kv.rw` | 1 fix inside RimThreaded (off switch: -rtmodfix:RimFridgeCacheLock=off) | 2026-11 |  |
 | [Shield Generators](https://steamcommunity.com/sharedfiles/filedetails/?id=2540563802) | `neronix17.shieldgenerators` | 1 fix inside RimThreaded (off switch: -rtmodfix:CoolingPlugFast=off) | 2026-11 |  |
 | [Smarter Construction](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Smarter+Construction) | `dhultgren.smarterconstruction` | 1 fix inside RimThreaded (off switch: -rtmodfix:ScPositionCacheLock=off) | 2026-11 |  |
@@ -86,4 +87,4 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
-_Updated 2026-11-30 12:00 UTC._
+_Updated 2026-11-30 13:24 UTC._
