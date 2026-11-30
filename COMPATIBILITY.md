@@ -37,8 +37,8 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
 | [CAI 5000 - Advanced AI + Fog Of War (continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3673768803) | `Krkr.rule56` | Its job log failed with RimThreaded on: it reads a helper step RimThreaded added when replaying job changes. Fixed in RimThreaded (direct calls instead); being tested. |  |  |
-| [Moyo 2.0 - Blood Stained Business](https://steamcommunity.com/sharedfiles/filedetails/?id=3756132017) | `Nemonian.MY2` | Its armor lookup table breaks under RimThreaded and then errors every tick (big slowdown). Fix written (MoyoArmorCompDirect, off switch -rtmodfix:MoyoArmorCompDirect=off), in testing |  | [#6](REPORTS.md#report-6) |
-| [Nivarian Race](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Nivarian+Race) | `keeptpa.nivarianrace` | Report 6 profile: the Sterilizer building made other threads wait. Being tested with and without RimThreaded |  | [#6](REPORTS.md#report-6) |
+| [Moyo 2.0 - Blood Stained Business](https://steamcommunity.com/sharedfiles/filedetails/?id=3756132017) | `Nemonian.MY2` | Its armor lookup table broke under RimThreaded and then errored every tick (big slowdown). Fix MoyoArmorCompDirect confirmed in testing (0 errors); ships with the next build (off switch -rtmodfix:MoyoArmorCompDirect=off) |  | [#6](REPORTS.md#report-6) |
+| [Nivarian Race](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Nivarian+Race) | `keeptpa.nivarianrace` | Report 6: the Sterilizer building runs about 8x slower under RimThreaded in our test (reproduced). Fix being worked on |  | [#6](REPORTS.md#report-6) |
 | [World Tech Level](https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030) | `m00nl1ght.WorldTechLevel` | Fixed in RimThreaded (it now changes shared game code after every other mod's patches); tested on a 1,500-mod list. The fix ships with the next update. |  |  |
 
 ## 🟢 Patched (43)
@@ -89,4 +89,4 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
-_Updated 2026-11-30 17:18 UTC._
+_Updated 2026-11-30 18:13 UTC._
