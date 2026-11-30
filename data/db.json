@@ -7,9 +7,10 @@
    "rt": "2.7.2.0",
    "game": "1.7.5021",
    "mods": 384,
-   "summary": "Load error fixed in m214. A crash with SpeakUp (a fork of it) under RimThreaded is fixed and confirmed in testing; it ships with the next build. Slowdown: the report's profile points at the Nivarian race's Sterilizer building. Our first test placed one, but the test colony died, so those speed numbers were not fair. A fair with/without test (same colony, Sterilizer on and off, with and without RimThreaded) is queued now.",
+   "summary": "Load error fixed in m214. A crash with SpeakUp (a fork of it) under RimThreaded is fixed and confirmed in testing; it ships with the next build. Slowdown: testing your mod list found a likely cause. Moyo 2.0 (Blood Stained Business) keeps an armor lookup table that breaks when RimThreaded runs pawns in parallel; after that it throws an error every tick and the game crawls (96 TPS in our test). A fix is written and being built now; the with/without test runs again on it. The Nivarian Sterilizer from your profile is part of the same test.",
    "modIds": [
     "jpt.speakup",
+    "Nemonian.MY2",
     "keeptpa.nivarianrace"
    ],
    "build": "m214",
@@ -202,6 +203,18 @@
    "reports": [],
    "fixes": [],
    "workshop": "3673768803"
+  },
+  {
+   "id": "Nemonian.MY2",
+   "name": "Moyo 2.0 - Blood Stained Business",
+   "status": "investigating",
+   "note": "Its armor lookup table breaks under RimThreaded and then errors every tick (big slowdown). Fix written (MoyoArmorCompDirect, off switch -rtmodfix:MoyoArmorCompDirect=off), in testing",
+   "since": "",
+   "reports": [
+    6
+   ],
+   "fixes": [],
+   "workshop": "3756132017"
   },
   {
    "id": "keeptpa.nivarianrace",
@@ -774,5 +787,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-30 16:35 UTC"
+ "updated": "2026-11-30 17:18 UTC"
 }
