@@ -32,11 +32,12 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386) | `ryder.turnitonoff` | On the original RimThreaded's list (2021), not retested yet |  |  |
 | [Windows](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Windows) | `Owlchemist.Windows` | On the original RimThreaded's list (2021); newest version is for 1.4 |  |  |
 
-## 🟡 Being checked (2)
+## 🟡 Being checked (3)
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
 | [CAI 5000 - Advanced AI + Fog Of War (continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3673768803) | `Krkr.rule56` | Its job log failed with RimThreaded on: it reads a helper step RimThreaded added when replaying job changes. Fixed in RimThreaded (direct calls instead); being tested. |  |  |
+| [Nivarian Race](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Nivarian+Race) | `keeptpa.nivarianrace` | Report 6 profile: the Sterilizer building made other threads wait. Being tested with and without RimThreaded |  | [#6](REPORTS.md#report-6) |
 | [World Tech Level](https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030) | `m00nl1ght.WorldTechLevel` | Fixed in RimThreaded (it now changes shared game code after every other mod's patches); tested on a 1,500-mod list. The fix ships with the next update. |  |  |
 
 ## 🟢 Patched (43)
@@ -61,12 +62,12 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Infusion 2](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Infusion+2) | `sk.infusion` | 1 fix inside RimThreaded (off switch: -rtmodfix:InfusionSoothed=off) | 2026-11 |  |
 | [Mankinds Finest](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Mankinds+Finest) | `Phonicmas.RimDark.MankindsFinest` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Modern Social Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3740700588) | `astryl.ModernSocialTab` | Works. Faster with large colonies since m213. | m213 |  |
-| [Pick Up And Haul](https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058) | `Mehni.PickUpAndHaul` | 1 fix inside RimThreaded (off switch: -rtmodfix:PuahStableSort=off) | 2026-11 |  |
+| [Pick Up And Haul](https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058) | `Mehni.PickUpAndHaul` | Fixes inside RimThreaded (off switch: -rtmodfix:<name>=off). From the next build they also work for forks of Pick Up And Haul (for example the Memegoddess fork) | 2026-11 |  |
 | [Resource Readout+](https://steamcommunity.com/sharedfiles/filedetails/?id=3844147232) | `cruesoe.resourcereadoutplus` |  | m214 |  |
 | [RimFridge: Now with Shelves!](https://steamcommunity.com/sharedfiles/filedetails/?id=2898411376) | `rimfridge.kv.rw` | 1 fix inside RimThreaded (off switch: -rtmodfix:RimFridgeCacheLock=off) | 2026-11 |  |
 | [Shield Generators](https://steamcommunity.com/sharedfiles/filedetails/?id=2540563802) | `neronix17.shieldgenerators` | 1 fix inside RimThreaded (off switch: -rtmodfix:CoolingPlugFast=off) | 2026-11 |  |
 | [Smarter Construction](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Smarter+Construction) | `dhultgren.smarterconstruction` | 1 fix inside RimThreaded (off switch: -rtmodfix:ScPositionCacheLock=off) | 2026-11 |  |
-| [SpeakUp](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=SpeakUp) | `jpt.speakup` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [SpeakUp](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=SpeakUp) | `jpt.speakup` | 4 fixes inside RimThreaded; the 4th (crash in report 6) ships with the next build. Forks of SpeakUp are detected too (off switch: -rtmodfix:<name>=off) | 2026-11 | [#6](REPORTS.md#report-6) |
 | [Trade UI Revised](https://steamcommunity.com/sharedfiles/filedetails/?id=2683622537) | `hobtook.tradeui` | Works with RimThreaded on its own. The blank trade screen reported with it came from Dynamic Trade Interface when both were loaded; fixed in m212. | m212 |  |
 | [Vanilla Events Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742) | `VanillaExpanded.VEE` | 1 fix inside RimThreaded (off switch: -rtmodfix:VeeCargoShipCopies=off) | 2026-11 |  |
 | [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013) | `OskarPotocki.VanillaFactionsExpanded.Core` | 5 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
@@ -87,4 +88,4 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
-_Updated 2026-11-30 14:52 UTC._
+_Updated 2026-11-30 16:35 UTC._

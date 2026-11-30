@@ -7,8 +7,11 @@
    "rt": "2.7.2.0",
    "game": "1.7.5021",
    "mods": 384,
-   "summary": "Load error fixed in m214. A crash with SpeakUp (a fork of it) under RimThreaded is fixed and confirmed in testing; it ships with the next build. The reported slowdown is still being reproduced.",
-   "modIds": [],
+   "summary": "Load error fixed in m214. A crash with SpeakUp (a fork of it) under RimThreaded is fixed and confirmed in testing; it ships with the next build. Slowdown: the report's profile points at the Nivarian race's Sterilizer building. Our first test placed one, but the test colony died, so those speed numbers were not fair. A fair with/without test (same colony, Sterilizer on and off, with and without RimThreaded) is queued now.",
+   "modIds": [
+    "jpt.speakup",
+    "keeptpa.nivarianrace"
+   ],
    "build": "m214",
    "repeats": 0
   },
@@ -199,6 +202,18 @@
    "reports": [],
    "fixes": [],
    "workshop": "3673768803"
+  },
+  {
+   "id": "keeptpa.nivarianrace",
+   "name": "Nivarian Race",
+   "status": "investigating",
+   "note": "Report 6 profile: the Sterilizer building made other threads wait. Being tested with and without RimThreaded",
+   "since": "",
+   "reports": [
+    6
+   ],
+   "fixes": [],
+   "workshop": ""
   },
   {
    "id": "m00nl1ght.WorldTechLevel",
@@ -445,7 +460,7 @@
    "id": "Mehni.PickUpAndHaul",
    "name": "Pick Up And Haul",
    "status": "patched",
-   "note": "1 fix inside RimThreaded (off switch: -rtmodfix:PuahStableSort=off)",
+   "note": "Fixes inside RimThreaded (off switch: -rtmodfix:<name>=off). From the next build they also work for forks of Pick Up And Haul (for example the Memegoddess fork)",
    "since": "2026-11",
    "reports": [],
    "fixes": [
@@ -505,13 +520,16 @@
    "id": "jpt.speakup",
    "name": "SpeakUp",
    "status": "patched",
-   "note": "3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "note": "4 fixes inside RimThreaded; the 4th (crash in report 6) ships with the next build. Forks of SpeakUp are detected too (off switch: -rtmodfix:<name>=off)",
    "since": "2026-11",
-   "reports": [],
+   "reports": [
+    6
+   ],
    "fixes": [
     "SpeakUpMissingContext",
     "SpeakUpThreads",
-    "SpeakUpPawnRules"
+    "SpeakUpPawnRules",
+    "SpeakUpScheduledScan"
    ],
    "workshop": ""
   },
@@ -756,5 +774,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-30 14:52 UTC"
+ "updated": "2026-11-30 16:35 UTC"
 }

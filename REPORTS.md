@@ -16,7 +16,7 @@ Patched and incompatible mods are collected in [COMPATIBILITY.md](COMPATIBILITY.
 
 | Report | Status | Date | RimThreaded | RimWorld | Mods | Summary | Mods involved | Fixed in |
 |---|---|---|---|---|---|---|---|---|
-| <a id="report-6"></a>**6** | 🟠 Looking into it | 2026-11-30 | 2.7.2.0 | 1.7.5021 | 384 | Load error fixed in m214. A crash with SpeakUp (a fork of it) under RimThreaded is fixed and confirmed in testing; it ships with the next build. The reported slowdown is still being reproduced. |  | m214 |
+| <a id="report-6"></a>**6** | 🟠 Looking into it | 2026-11-30 | 2.7.2.0 | 1.7.5021 | 384 | Load error fixed in m214. A crash with SpeakUp (a fork of it) under RimThreaded is fixed and confirmed in testing; it ships with the next build. Slowdown: the report's profile points at the Nivarian race's Sterilizer building. Our first test placed one, but the test colony died, so those speed numbers were not fair. A fair with/without test (same colony, Sterilizer on and off, with and without RimThreaded) is queued now. | [SpeakUp](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=SpeakUp), [Nivarian Race](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Nivarian+Race) | m214 |
 | <a id="report-4"></a>**4** | 🔴 Incompatible | 2026-11-28 | 2.7.2.0 | 1.7.5005 | 15 | Pawn jobs broke ('tried to get CurToil'), game unplayable. Cause: Butter++ takes over the game's tick list. Butter++ is now marked incompatible; turn it off when using RimThreaded. | [Butter++](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Butter%2B%2B) | m210 |
 
-_Updated 2026-11-30 14:52 UTC._
+_Updated 2026-11-30 16:35 UTC._
