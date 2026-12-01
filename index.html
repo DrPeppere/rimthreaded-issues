@@ -44,6 +44,7 @@ code { font-size: 12.5px; color: var(--muted); word-break: break-all; }
 .s-investigating { color: var(--orange); background: var(--orange-bg); }
 .s-patched { color: var(--green); background: var(--green-bg); }
 .s-incompatible { color: var(--red); background: var(--red-bg); }
+.s-compatible { color: var(--green); background: transparent; border: 1px solid var(--green); }
 .s-notours { color: var(--grey); background: var(--grey-bg); }
 .num { font-weight: 700; white-space: nowrap; }
 .muted { color: var(--muted); }
@@ -136,7 +137,8 @@ const MOD = {
   incompatible: ["Incompatible", "s-incompatible", "do not use together with RimThreaded"],
   investigating: ["Being checked", "s-investigating-mod", "reported, being tested"],
   notours: ["Not RimThreaded", "s-notours", "has a problem of its own on 1.7"],
-  patched: ["Patched", "s-patched", "RimThreaded fixes its problems itself (each fix has its own off switch)"]
+  patched: ["Patched", "s-patched", "RimThreaded fixes its problems itself (each fix has its own off switch)"],
+  compatible: ["Compatible", "s-compatible", "tested with RimThreaded, no problem found"]
 };
 let db = { reports: [], mods: [] }, view = "reports", filter = null, hitId = null;
 const $ = id => document.getElementById(id);
@@ -187,7 +189,7 @@ function render() {
       html += `<tr><td>${modLink(m)}</td><td>${pill(MOD, m.status)}</td><td class="hide-sm"><code>${esc(m.id)}</code></td><td class="sum">${esc(m.note)}</td><td class="hide-sm">${esc(m.since)}</td><td>${reps}</td></tr>`;
     }
     if (!shown) html += `<tr><td colspan="6" class="muted">No mods match.</td></tr>`;
-    $("count").textContent = `${shown} of ${db.mods.length} mods. A mod that is not listed has not shown a problem so far.`;
+    $("count").textContent = `${shown} of ${db.mods.length} mods. Performance mods that change ticking are listed as incompatible. A mod that is not listed has not been tested yet.`;
   }
   $("tbl").innerHTML = html + "</tbody>";
   if (hitId && view === "reports") { const el = document.getElementById("report-" + hitId); if (el) el.scrollIntoView({ block: "center" }); }
