@@ -165,6 +165,16 @@
    "workshop": ""
   },
   {
+   "id": "soap.overclock",
+   "name": "Overclock",
+   "status": "incompatible",
+   "note": "A multithreading mod of its own: it ticks pawns in parallel on its own worker pool and rewrites the tick lists. Two schedulers cannot share the tick lists. Use Overclock or RimThreaded, not both. RimThreaded warns about it in game from the next build.",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "3828406061"
+  },
+  {
    "id": "tachyonite.pawnmorpherpublic",
    "name": "Pawnmorpher",
    "status": "incompatible",
@@ -898,5 +908,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-12-01 11:55 UTC"
+ "updated": "2026-12-01 18:03 UTC"
 }

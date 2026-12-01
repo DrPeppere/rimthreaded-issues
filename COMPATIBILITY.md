@@ -11,7 +11,7 @@ Mods tested or reported with RimThreaded Overclocked (RimWorld 1.7). Inspired by
 
 A mod that is not listed has not shown a problem so far (RimThreaded is tested with over 1,300 mods). Found one? Send a report from the game; it shows up on the [report board](REPORTS.md).
 
-## 🔴 Incompatible (16)
+## 🔴 Incompatible (17)
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Dreamer's Dream](https://steamcommunity.com/sharedfiles/filedetails/?id=3584984139) | `qarsoonmeel.dreamersdream` | On the original RimThreaded's list (2021), not retested yet |  |  |
 | [IsoRim Project Z](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=IsoRim+Project+Z) | `Peren.IsoRimProjectZ` | Its region search breaks map generation ('Region is already closed', then a crash) |  |  |
 | [Multiplayer](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Multiplayer) | `rwmt.Multiplayer` | Needs a game that runs on one thread in a fixed order |  |  |
+| [Overclock](https://steamcommunity.com/sharedfiles/filedetails/?id=3828406061) | `soap.overclock` | A multithreading mod of its own: it ticks pawns in parallel on its own worker pool and rewrites the tick lists. Two schedulers cannot share the tick lists. Use Overclock or RimThreaded, not both. RimThreaded warns about it in game from the next build. |  |  |
 | [Pawnmorpher](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855) | `tachyonite.pawnmorpherpublic` | On the original RimThreaded's list (2021), not retested yet |  |  |
 | [Prepatcher](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Prepatcher) | `zetrith.prepatcher` | Rewrites the game's code at load, which RimThreaded also does |  |  |
 | [Prisoner Arena](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505) | `mlie.prisonerarena` | On the original RimThreaded's list (2021), not retested yet |  |  |
@@ -92,4 +93,4 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
-_Updated 2026-12-01 11:55 UTC._
+_Updated 2026-12-01 18:03 UTC._
