@@ -7,7 +7,7 @@
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 51,
-   "summary": "Vanilla Gravship Expanded gravhulk could not launch with RimThreaded (no power, fuel 0/0). Cause found in RimThreaded and fixed in a test build. On the sent save a real launch and landing with the fix now matches the game without RimThreaded exactly (same cargo and crew, same fuel use, all parts working after landing). Final checks, then it ships in the next update.",
+   "summary": "Vanilla Gravship Expanded gravhulk could not launch with RimThreaded (no power, fuel 0/0). Cause found in RimThreaded and fixed in build m217: on the sent save a real launch and landing now matches the game without RimThreaded exactly (same cargo and crew, same fuel use, all 32 parts working, power and full fuel after landing). Also fixed: Raycast Lighting door errors on that save. m217 passed all release checks; the Workshop update is being retried and this turns green when it is live.",
    "modIds": [
     "vanillaexpanded.gravship2"
    ],
@@ -21,7 +21,7 @@
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 43,
-   "summary": "Vanilla Gravship Expanded gravhulk could not launch with RimThreaded (no power, fuel 0/0). Cause found in RimThreaded and fixed in a test build. On the sent save a real launch and landing with the fix now matches the game without RimThreaded exactly (same cargo and crew, same fuel use, all parts working after landing). Final checks, then it ships in the next update.",
+   "summary": "Vanilla Gravship Expanded gravhulk could not launch with RimThreaded (no power, fuel 0/0). Cause found in RimThreaded and fixed in build m217: on the sent save a real launch and landing now matches the game without RimThreaded exactly (same cargo and crew, same fuel use, all 32 parts working, power and full fuel after landing). Also fixed: Raycast Lighting door errors on that save. m217 passed all release checks; the Workshop update is being retried and this turns green when it is live.",
    "modIds": [
     "vanillaexpanded.gravship2"
    ],
@@ -49,7 +49,7 @@
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 494,
-   "summary": "Avoid Friendly Fire errors with RimThreaded: fixed in a test build (its shared status list is now locked). Also found: our report tool hid the player's name inside three mod ids, which made the sent mod list unusable for testing; fixed in RimThreaded and in our tools. Both fixes are in the next update's candidate, which is being tested now.",
+   "summary": "Avoid Friendly Fire errors with RimThreaded: fixed in build m217 (its shared status list is now locked; a run of the sent mod list shows the lock active and no Avoid Friendly Fire errors). Also fixed: our report tool hid the player's name inside three mod ids, which made the sent mod list unusable; fixed in m217 and in our tools. m217 passed all release checks; the Workshop update is being retried and this turns green when it is live.",
    "modIds": [
     "falconne.AFF"
    ],
@@ -898,5 +898,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-12-01 07:41 UTC"
+ "updated": "2026-12-01 11:19 UTC"
 }
