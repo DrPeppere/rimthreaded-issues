@@ -30,12 +30,12 @@
   },
   {
    "id": 9,
-   "status": "investigating",
+   "status": "patched",
    "date": "2026-12-01",
    "rt": "m214",
    "game": "1.7.5021",
    "mods": 42,
-   "summary": "Same cause as report 7, fixed in RimThreaded m216. On your mod list with the fix: 11,500-12,800 TPS at 12 FPS; with the fix switched off: about 3,000 TPS at 3 FPS. The Workshop update is waiting on a Steam sign-in on our side and follows as soon as it is back; until then turning SQUISHY Melee off avoids it.",
+   "summary": "Same Melee slowdown as report 7: fixed in m216 (on the Workshop now; our test with your list went from about 3,000 to 12,000 TPS). Thank you.",
    "modIds": [
     "local.gunrecoil.melee"
    ],
@@ -58,12 +58,12 @@
   },
   {
    "id": 7,
-   "status": "investigating",
+   "status": "patched",
    "date": "2026-11-30",
    "rt": "m214",
    "game": "1.7.5021",
    "mods": 39,
-   "summary": "Fixed in RimThreaded m216 (passed its release checks today). With your exact mod list and colony, all 11 colonists alive: 7,300-10,400 TPS and about 12 FPS (before: 450-980 TPS, 1-2 FPS; without RimThreaded: about 4,800 TPS). Cause: a RimThreaded lock and SQUISHY Melee's own lock were taken in opposite orders, so drawing waited 100 ms several times per frame. The Workshop update is waiting on a Steam sign-in on our side and follows as soon as it is back; until then turning SQUISHY Melee off avoids it. Off switch if anything looks wrong: -rtclasslockorder=off.",
+   "summary": "Melee slowdown with mods that take their own locks: fixed in m216 (on the Workshop now). Off switch if needed: -rtclasslockorder=off. Thank you for the report.",
    "modIds": [
     "local.gunrecoil.melee"
    ],
@@ -898,5 +898,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-12-01 04:57 UTC"
+ "updated": "2026-12-01 05:06 UTC"
 }
