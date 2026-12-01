@@ -7,7 +7,7 @@
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 43,
-   "summary": "Looking into it (m215, 41 mods). We are checking which RimThreaded change makes the Vanilla Gravship Expanded gravcore/gravhulk miss its fuel tanks and bridge (no errors in your log, so it is a silent link check, not a crash). Your save did not reach us (an upload problem on our side, being fixed), so we are working from the game code; a fix follows here.",
+   "summary": "Looking into it (m215, 41 mods). Found: under RimThreaded the Vanilla Gravship Expanded grav engines ran their power check on worker threads, where VGE's engine reports 0 power, and the engine's list of connected parts could be rebuilt by two threads at once, so far parts (bridge, fuel tanks) dropped out of the link check with no error. A fix is written and in testing. Your save did not reach us: the save upload on our side was not switched on, our fault; it works now. If you can, send one more report with the save from your gravship colony, so we can check the fix on it.",
    "modIds": [
     "vanillaexpanded.gravship2"
    ],
@@ -35,7 +35,7 @@
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 494,
-   "summary": "Looking into it (m215, Linux, 494 mods, save included). Found so far: (1) Avoid Friendly Fire keeps one shared list of pawn states; with RimThreaded several threads add to it at once, which leaves empty entries, and then every check of that list fails (about 2,000 errors in your log, also in its pawn overlay drawing). That one is ours: a fix inside RimThreaded is being written. (2) Some ticks wait up to 1 second on the storyteller step; we are loading your save with your mod list to find which incident or mod causes that.",
+   "summary": "Looking into it (m215, Linux, 494 mods). Found so far: (1) Avoid Friendly Fire keeps one shared list of pawn states; with RimThreaded several threads add to it at once, which leaves empty entries, and then every check of that list fails (about 2,000 errors in your log, also in its pawn overlay drawing). That one is ours: a fix inside RimThreaded is being written. (2) Some ticks wait up to 1 second on the storyteller step; we are loading your save with your mod list to find which incident or mod causes that. Your save did not reach us: the save upload on our side was not switched on, our fault; it works now. If you can, send one more report with the save after the storyteller slowdown shows up.",
    "modIds": [
     "falconne.AFF"
    ],
@@ -884,5 +884,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-12-01 03:48 UTC"
+ "updated": "2026-12-01 04:33 UTC"
 }
