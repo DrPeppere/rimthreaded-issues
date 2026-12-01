@@ -2,13 +2,15 @@
  "reports": [
   {
    "id": 12,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-01",
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 51,
    "summary": "",
-   "modIds": [],
+   "modIds": [
+    "vanillaexpanded.gravship2"
+   ],
    "build": "",
    "repeats": 0
   },
@@ -19,7 +21,7 @@
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 43,
-   "summary": "Looking into it (m215, 41 mods). Found: under RimThreaded the Vanilla Gravship Expanded grav engines ran their power check on worker threads, where VGE's engine reports 0 power, and the engine's list of connected parts could be rebuilt by two threads at once, so far parts (bridge, fuel tanks) dropped out of the link check with no error. A fix is written and in testing. Your save did not reach us: the save upload on our side was not switched on, our fault; it works now. If you can, send one more report with the save from your gravship colony, so we can check the fix on it.",
+   "summary": "Thank you, your save arrived (report 12). Found so far: under RimThreaded the Vanilla Gravship Expanded grav engines ran their power check on worker threads, where VGE's engine reports 0 power, and the engine's list of connected parts could be rebuilt by two threads at once, so far parts (bridge, fuel tanks) dropped out of the link check with no error. A fix is written; we are now loading your save with and without it and comparing what the engine sees (fuel tanks, bridge, launch check). Result and fix follow here.",
    "modIds": [
     "vanillaexpanded.gravship2"
    ],
@@ -896,5 +898,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-12-01 04:55 UTC"
+ "updated": "2026-12-01 04:56 UTC"
 }
