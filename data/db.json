@@ -7,7 +7,7 @@
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 51,
-   "summary": "Vanilla Gravship Expanded gravhulk could not launch with RimThreaded (no power, fuel 0/0). Cause found in RimThreaded and fixed in a test build: on the sent save the engine now has power, full fuel and the launch is accepted. Now testing a real launch and landing against the game without RimThreaded before release.",
+   "summary": "Vanilla Gravship Expanded gravhulk could not launch with RimThreaded (no power, fuel 0/0). Cause found in RimThreaded and fixed in a test build. On the sent save a real launch and landing with the fix now matches the game without RimThreaded exactly (same cargo and crew, same fuel use, all parts working after landing). Final checks, then it ships in the next update.",
    "modIds": [
     "vanillaexpanded.gravship2"
    ],
@@ -21,7 +21,7 @@
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 43,
-   "summary": "Vanilla Gravship Expanded gravhulk could not launch with RimThreaded (no power, fuel 0/0). Cause found in RimThreaded and fixed in a test build: on the sent save the engine now has power, full fuel and the launch is accepted. Now testing a real launch and landing against the game without RimThreaded before release.",
+   "summary": "Vanilla Gravship Expanded gravhulk could not launch with RimThreaded (no power, fuel 0/0). Cause found in RimThreaded and fixed in a test build. On the sent save a real launch and landing with the fix now matches the game without RimThreaded exactly (same cargo and crew, same fuel use, all parts working after landing). Final checks, then it ships in the next update.",
    "modIds": [
     "vanillaexpanded.gravship2"
    ],
@@ -898,5 +898,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-12-01 06:36 UTC"
+ "updated": "2026-12-01 07:36 UTC"
 }
