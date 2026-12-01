@@ -32,12 +32,13 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386) | `ryder.turnitonoff` | On the original RimThreaded's list (2021), not retested yet |  |  |
 | [Windows](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Windows) | `Owlchemist.Windows` | On the original RimThreaded's list (2021); newest version is for 1.4 |  |  |
 
-## 🟡 Being checked (3)
+## 🟡 Being checked (4)
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
 | [Avoid Friendly Fire](https://steamcommunity.com/sharedfiles/filedetails/?id=3532871145) | `falconne.AFF` | Report 8: its shared pawn-state list is filled from several threads at once under RimThreaded (empty entries, then errors every tick and in the pawn overlay). Fix inside RimThreaded in progress. |  | [#8](REPORTS.md#report-8) |
 | [CAI 5000 - Advanced AI + Fog Of War (continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3673768803) | `Krkr.rule56` | Its job log failed with RimThreaded on: it reads a helper step RimThreaded added when replaying job changes. Fixed in RimThreaded (direct calls instead); being tested. |  |  |
+| [SQUISHY Melee](https://steamcommunity.com/sharedfiles/filedetails/?id=3839642536) | `local.gunrecoil.melee` | With RimThreaded m214/m215: FPS about 1 in fights (lock order with the mod's own lock). Fix in testing. |  | [#7](REPORTS.md#report-7) |
 | [World Tech Level](https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030) | `m00nl1ght.WorldTechLevel` | Fixed in RimThreaded (it now changes shared game code after every other mod's patches); tested on a 1,500-mod list. The fix ships with the next update. |  |  |
 
 ## 🟢 Patched (45)
@@ -90,4 +91,4 @@ A mod that is not listed has not shown a problem so far (RimThreaded is tested w
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
-_Updated 2026-12-01 00:37 UTC._
+_Updated 2026-12-01 00:46 UTC._
