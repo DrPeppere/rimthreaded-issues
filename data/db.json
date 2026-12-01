@@ -2,13 +2,15 @@
  "reports": [
   {
    "id": 9,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-01",
    "rt": "m214",
    "game": "1.7.5021",
    "mods": 42,
-   "summary": "",
-   "modIds": [],
+   "summary": "Same cause as report 7 (same mod list plus 4 mods, SQUISHY Melee included): your profile shows drawing taking 140 of every 144 ms per frame. A RimThreaded lock and SQUISHY Melee's own lock were taken in opposite orders, so pawn drawing kept waiting out a 100 ms safety timeout. Fix written and being tested on our test PC now, with your exact 42-mod list in a new game; release as soon as it passes. Until then, turning off SQUISHY Melee avoids it.",
+   "modIds": [
+    "local.gunrecoil.melee"
+   ],
    "build": "",
    "repeats": 0
   },
@@ -260,10 +262,11 @@
    "id": "local.gunrecoil.melee",
    "name": "SQUISHY Melee",
    "status": "investigating",
-   "note": "With RimThreaded m214/m215: FPS about 1 in fights (lock order with the mod's own lock). Fix in testing.",
+   "note": "With RimThreaded m214/m215: FPS about 1 once pawns fight (lock order with the mod's own lock). Fix in testing; turn SQUISHY Melee off until then.",
    "since": "",
    "reports": [
-    7
+    7,
+    9
    ],
    "fixes": [],
    "workshop": "3839642536"
@@ -855,5 +858,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-12-01 01:05 UTC"
+ "updated": "2026-12-01 01:07 UTC"
 }
