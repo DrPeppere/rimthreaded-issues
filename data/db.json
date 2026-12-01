@@ -7,7 +7,7 @@
    "rt": "m214",
    "game": "1.7.5021",
    "mods": 39,
-   "summary": "Looking into it. Your game slows to about 1 FPS / 20 TPS after 30-60 s of play (Linux, 39 mods, build m214). The report was sent about 12 s into play, so it has no slowdown profile yet; the log only shows harmless load errors from mods no longer in the list (FPS+, an older RimThreaded add-on). We are loading your exact mod list on our test PC to reproduce it. If you can, please send another report after the slowdown has lasted a minute (the profile is then included), and try m215 (out today).",
+   "summary": "Reproduced on our test PC with your exact mod list (Windows): with RimThreaded the game drops to about 1 FPS (ticks stay fast), without it 11 FPS. So it is ours. Measuring which part of each frame takes the time now; fix to follow. The Show Me Your Hands drawing errors in your log also happen without RimThreaded (that mod's own bug with the animation mod).",
    "modIds": [],
    "build": "",
    "repeats": 0
@@ -803,5 +803,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-11-30 23:50 UTC"
+ "updated": "2026-12-01 00:23 UTC"
 }
