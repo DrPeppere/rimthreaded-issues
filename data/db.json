@@ -2,13 +2,15 @@
  "reports": [
   {
    "id": 8,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-01",
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 494,
-   "summary": "",
-   "modIds": [],
+   "summary": "Looking into it (m215, Linux, 494 mods, save included). Found so far: (1) Avoid Friendly Fire keeps one shared list of pawn states; with RimThreaded several threads add to it at once, which leaves empty entries, and then every check of that list fails (about 2,000 errors in your log, also in its pawn overlay drawing). That one is ours: a fix inside RimThreaded is being written. (2) Some ticks wait up to 1 second on the storyteller step; we are loading your save with your mod list to find which incident or mod causes that.",
+   "modIds": [
+    "falconne.AFF"
+   ],
    "build": "",
    "repeats": 0
   },
@@ -217,6 +219,18 @@
    "reports": [],
    "fixes": [],
    "workshop": ""
+  },
+  {
+   "id": "falconne.AFF",
+   "name": "Avoid Friendly Fire",
+   "status": "investigating",
+   "note": "Report 8: its shared pawn-state list is filled from several threads at once under RimThreaded (empty entries, then errors every tick and in the pawn overlay). Fix inside RimThreaded in progress.",
+   "since": "",
+   "reports": [
+    8
+   ],
+   "fixes": [],
+   "workshop": "3532871145"
   },
   {
    "id": "Krkr.rule56",
@@ -815,5 +829,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-12-01 00:36 UTC"
+ "updated": "2026-12-01 00:37 UTC"
 }
