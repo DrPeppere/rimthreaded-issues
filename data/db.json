@@ -49,7 +49,7 @@
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 494,
-   "summary": "Looking into it (m215, Linux, 494 mods). (1) Avoid Friendly Fire keeps one shared list of pawn states; with RimThreaded several threads change it at once, which leaves empty entries, and then every check of that list fails (about 2,000 errors in your log, also in its pawn overlay drawing). That one is ours: the fix inside RimThreaded is being written now. (2) Some ticks wait up to 1 second on the storyteller step: your mod list is now installed on our test PC (493 of 494) and runs next, with and without RimThreaded. If you can, send one more report with the save after the storyteller slowdown shows up (save upload works since 2026-11-30).",
+   "summary": "Avoid Friendly Fire errors with RimThreaded: fixed in a test build (its shared status list is now locked). Also found: our report tool hid the player's name inside three mod ids, which made the sent mod list unusable for testing; fixed in RimThreaded and in our tools. Both fixes are in the next update's candidate, which is being tested now.",
    "modIds": [
     "falconne.AFF"
    ],
@@ -898,5 +898,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-12-01 07:36 UTC"
+ "updated": "2026-12-01 07:41 UTC"
 }
