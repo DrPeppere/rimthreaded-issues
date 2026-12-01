@@ -2,12 +2,12 @@
  "reports": [
   {
    "id": 12,
-   "status": "investigating",
+   "status": "patched",
    "date": "2026-12-01",
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 51,
-   "summary": "Vanilla Gravship Expanded gravhulk could not launch with RimThreaded (no power, fuel 0/0). Cause found in RimThreaded and fixed in build m217: on the sent save a real launch and landing now matches the game without RimThreaded exactly (same cargo and crew, same fuel use, all 32 parts working, power and full fuel after landing). Also fixed: Raycast Lighting door errors on that save. m217 passed all release checks; the Workshop update is being retried and this turns green when it is live.",
+   "summary": "Vanilla Gravship Expanded gravhulk could not launch with RimThreaded (no power, fuel 0/0). Cause was in RimThreaded; fixed in m217 (on the Workshop now). On the sent save a real launch and landing now matches the game without RimThreaded exactly: same cargo and crew, same fuel use, all 32 parts working, power and full fuel after landing. Also fixed: Raycast Lighting door errors on that save. Note: the colony on this save dies to a bear and anomaly creatures with or without RimThreaded.",
    "modIds": [
     "vanillaexpanded.gravship2"
    ],
@@ -16,12 +16,12 @@
   },
   {
    "id": 10,
-   "status": "investigating",
+   "status": "patched",
    "date": "2026-12-01",
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 43,
-   "summary": "Vanilla Gravship Expanded gravhulk could not launch with RimThreaded (no power, fuel 0/0). Cause found in RimThreaded and fixed in build m217: on the sent save a real launch and landing now matches the game without RimThreaded exactly (same cargo and crew, same fuel use, all 32 parts working, power and full fuel after landing). Also fixed: Raycast Lighting door errors on that save. m217 passed all release checks; the Workshop update is being retried and this turns green when it is live.",
+   "summary": "Vanilla Gravship Expanded gravhulk could not launch with RimThreaded (no power, fuel 0/0). Cause was in RimThreaded; fixed in m217 (on the Workshop now). On the sent save a real launch and landing now matches the game without RimThreaded exactly: same cargo and crew, same fuel use, all 32 parts working, power and full fuel after landing. Also fixed: Raycast Lighting door errors on that save. Note: the colony on this save dies to a bear and anomaly creatures with or without RimThreaded.",
    "modIds": [
     "vanillaexpanded.gravship2"
    ],
@@ -44,12 +44,12 @@
   },
   {
    "id": 8,
-   "status": "investigating",
+   "status": "patched",
    "date": "2026-12-01",
    "rt": "m215",
    "game": "1.7.5021",
    "mods": 494,
-   "summary": "Avoid Friendly Fire errors with RimThreaded: fixed in build m217 (its shared status list is now locked; a run of the sent mod list shows the lock active and no Avoid Friendly Fire errors). Also fixed: our report tool hid the player's name inside three mod ids, which made the sent mod list unusable; fixed in m217 and in our tools. m217 passed all release checks; the Workshop update is being retried and this turns green when it is live.",
+   "summary": "Avoid Friendly Fire errors with RimThreaded: fixed in m217 (on the Workshop now); its shared status list is now locked, and a run of the sent mod list shows no Avoid Friendly Fire errors. Also fixed in m217: our report tool hid the player's name inside three mod ids, which made the sent mod list unusable for testing.",
    "modIds": [
     "falconne.AFF"
    ],
@@ -898,5 +898,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-12-01 11:19 UTC"
+ "updated": "2026-12-01 11:55 UTC"
 }
