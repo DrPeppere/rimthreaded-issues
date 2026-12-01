@@ -21,11 +21,11 @@
    "rt": "m214",
    "game": "1.7.5021",
    "mods": 42,
-   "summary": "Same cause as report 7 (SQUISHY Melee + a RimThreaded lock taken in opposite orders). Fix confirmed on our test PC (about 10x faster on report 7's colony with all colonists alive, ~12 FPS instead of 1-2) and in the release checks now; ships as soon as they pass (expected within about 2 hours). Until then, turning off SQUISHY Melee avoids it.",
+   "summary": "Same cause as report 7, fixed in RimThreaded m216. On your mod list with the fix: 11,500-12,800 TPS at 12 FPS; with the fix switched off: about 3,000 TPS at 3 FPS. The Workshop update is waiting on a Steam sign-in on our side and follows as soon as it is back; until then turning SQUISHY Melee off avoids it.",
    "modIds": [
     "local.gunrecoil.melee"
    ],
-   "build": "",
+   "build": "m216",
    "repeats": 0
   },
   {
@@ -49,11 +49,11 @@
    "rt": "m214",
    "game": "1.7.5021",
    "mods": 39,
-   "summary": "Fix confirmed on our test PC with your exact mod list and colony: with all 11 colonists alive the game now runs at 7,300-10,400 TPS and about 12 FPS (before the fix: 450-980 TPS, 1-2 FPS; without RimThreaded: about 4,800 TPS). Cause: a RimThreaded lock and SQUISHY Melee's own lock were taken in opposite orders, so pawn drawing kept waiting out a 100 ms safety timeout. The fix is a general rule (RimThreaded's lock is always taken first) and is in the release checks now; it ships as soon as they pass (expected within about 2 hours). Show Me Your Hands drawing errors also happen without RimThreaded (that mod's own bug).",
+   "summary": "Fixed in RimThreaded m216 (passed its release checks today). With your exact mod list and colony, all 11 colonists alive: 7,300-10,400 TPS and about 12 FPS (before: 450-980 TPS, 1-2 FPS; without RimThreaded: about 4,800 TPS). Cause: a RimThreaded lock and SQUISHY Melee's own lock were taken in opposite orders, so drawing waited 100 ms several times per frame. The Workshop update is waiting on a Steam sign-in on our side and follows as soon as it is back; until then turning SQUISHY Melee off avoids it. Off switch if anything looks wrong: -rtclasslockorder=off.",
    "modIds": [
     "local.gunrecoil.melee"
    ],
-   "build": "",
+   "build": "m216",
    "repeats": 0
   },
   {
@@ -884,5 +884,5 @@
    "workshop": "3596077324"
   }
  ],
- "updated": "2026-12-01 02:16 UTC"
+ "updated": "2026-12-01 03:48 UTC"
 }
