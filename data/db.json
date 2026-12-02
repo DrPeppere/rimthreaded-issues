@@ -178,8 +178,8 @@
    "id": "soap.overclock",
    "name": "Overclock",
    "status": "incompatible",
-   "note": "A multithreading mod of its own: it ticks pawns in parallel on its own worker pool and rewrites the tick lists. Two schedulers cannot share the tick lists. Use Overclock or RimThreaded, not both. RimThreaded warns about it in game from the next build.",
-   "since": "",
+   "note": "A multithreading mod of its own: it ticks pawns in parallel on its own worker pool and rewrites the tick lists. Two schedulers cannot share the tick lists. Use Overclock or RimThreaded, not both. RimThreaded warns about it in game since m218.",
+   "since": "m218",
    "reports": [],
    "fixes": [],
    "workshop": "3828406061"
@@ -753,7 +753,7 @@
    "id": "OskarPotocki.VanillaFactionsExpanded.Core",
    "name": "Vanilla Expanded Framework",
    "status": "patched",
-   "note": "5 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off)",
+   "note": "5 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off). m218: fixes updated for game version 1.7.5026.",
    "since": "2026-11",
    "reports": [],
    "fixes": [
@@ -19268,5 +19268,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-01 18:42 UTC"
+ "updated": "2026-12-02 05:37 UTC"
 }
