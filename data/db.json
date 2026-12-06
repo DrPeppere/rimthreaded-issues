@@ -7,8 +7,11 @@
    "rt": "m221",
    "game": "1.7.5028",
    "mods": 603,
-   "summary": "Looking into it. First finding: a RimThreaded edit on the game's cell lookup left an invalid instruction behind once Logical Floors patched the same method, so Logical Floors turned itself off and Magic Storage's Logical Floors support failed with it. A fix is being built and tested; the load time and TPS parts are being checked with your mod list.",
-   "modIds": [],
+   "summary": "Three parts. (1) Logical Floors turned itself off (and Magic Storage's Logical Floors support with it): caused by RimThreaded. Our safety check on the game's cell lookup left an instruction prefix behind when Logical Floors patched the same method, and the game rejected it. Fixed and tested (the same error before the fix, a clean patch after); it is in the next build, which is in its release checks now. (2) Load time: confirmed; with about 600 mods RimThreaded's start-up patching takes minutes. A faster start-up is being built. (3) TPS: your profile shows most tick time in pawns off the map and in one colonist's job search; we are testing it with your mod list next. Thank you for the detailed report.",
+   "modIds": [
+    "moont.dd.logicalfloors",
+    "mjcg.magicstorage"
+   ],
    "build": "",
    "repeats": 0
   },
@@ -508,6 +511,20 @@
     "CeParryLock"
    ],
    "workshop": ""
+  },
+  {
+   "id": "moont.dd.logicalfloors",
+   "name": "dd.Logical Floors",
+   "status": "patched",
+   "note": "Turned itself off under RimThreaded (invalid program in the game's cell lookup, from a RimThreaded instruction prefix). Fixed inside RimThreaded in the build after m222; off switch -rtprefixcleanup=off.",
+   "since": "m223",
+   "reports": [
+    14
+   ],
+   "fixes": [
+    "PrefixCleanup"
+   ],
+   "workshop": "3813239016"
   },
   {
    "id": "Dubwise.DubsBadHygiene",
@@ -19323,5 +19340,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-06 09:49 UTC"
+ "updated": "2026-12-06 10:01 UTC"
 }

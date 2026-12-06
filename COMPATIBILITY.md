@@ -50,7 +50,7 @@ Performance and multithreading mods that change how the game ticks are listed as
 | [Vanilla Gravship Expanded - Chapter 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3799737423) | `vanillaexpanded.gravship2` | With RimThreaded m215: gravcore/gravhulk does not see VGE fuel tanks and bridge, can't launch (report 10). Being investigated. |  | [#10](REPORTS.md#report-10) |
 | [World Tech Level](https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030) | `m00nl1ght.WorldTechLevel` | Fixed in RimThreaded (it now changes shared game code after every other mod's patches); tested on a 1,500-mod list. The fix ships with the next update. |  |  |
 
-## 🟢 Patched (47)
+## 🟢 Patched (48)
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
@@ -61,6 +61,7 @@ Performance and multithreading mods that change how the game ticks are listed as
 | [Alpha Memes](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Alpha+Memes) | `Sarg.AlphaMemes` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Character Editor](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Character+Editor) | `void.charactereditor` | 1 fix inside RimThreaded (off switch: -rtmodfix:CharacterEditorIcon=off) | 2026-11 |  |
 | [Combat Extended](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Combat+Extended) | `CETeam.CombatExtended` | 5 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [dd.Logical Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=3813239016) | `moont.dd.logicalfloors` | Turned itself off under RimThreaded (invalid program in the game's cell lookup, from a RimThreaded instruction prefix). Fixed inside RimThreaded in the build after m222; off switch -rtprefixcleanup=off. | m223 | [#14](REPORTS.md#report-14) |
 | [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) | `Dubwise.DubsBadHygiene` | 1 fix inside RimThreaded (off switch: -rtmodfix:DbhBedpanReserve=off) | 2026-11 |  |
 | [Dynamic Trade Interface](https://steamcommunity.com/sharedfiles/filedetails/?id=3020706506) | `zeracronius.dynamictradeinterface` | Orbital trades opened from the comms console (and trades a colonist walks up to) showed a blank trade screen with RimThreaded: the colonist's job runs on a worker thread and the trade window could not set itself up there. Fixed in m212. | m212 |  |
 | [Giddy-Up 2](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Giddy-Up+2) | `MemeGoddess.GiddyUp` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
@@ -1937,4 +1938,4 @@ Performance and multithreading mods that change how the game ticks are listed as
 | [让露珠卵再次伟大！](https://steamcommunity.com/sharedfiles/filedetails/?id=3373605540) | `xxk.makeaxolotlegggreatagain` | Tested with RimThreaded (player report lists): no problem found. | m217 |  |
 | [鼠族名称扩展RatkinNamePlus](https://steamcommunity.com/sharedfiles/filedetails/?id=3116965370) | `thewwworld.ratkinnameplus` | Tested with RimThreaded (player report lists): no problem found. | m217 |  |
 
-_Updated 2026-12-06 09:49 UTC._
+_Updated 2026-12-06 10:01 UTC._
