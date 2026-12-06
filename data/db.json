@@ -2,12 +2,12 @@
  "reports": [
   {
    "id": 14,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-06",
    "rt": "m221",
    "game": "1.7.5028",
    "mods": 603,
-   "summary": "",
+   "summary": "Looking into it. First finding: a RimThreaded edit on the game's cell lookup left an invalid instruction behind once Logical Floors patched the same method, so Logical Floors turned itself off and Magic Storage's Logical Floors support failed with it. A fix is being built and tested; the load time and TPS parts are being checked with your mod list.",
    "modIds": [],
    "build": "",
    "repeats": 0
@@ -19323,5 +19323,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-06 09:46 UTC"
+ "updated": "2026-12-06 09:49 UTC"
 }
