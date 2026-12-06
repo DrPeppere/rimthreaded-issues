@@ -2,14 +2,17 @@
  "reports": [
   {
    "id": 13,
-   "status": "unread",
+   "status": "patched",
    "date": "2026-12-05",
    "rt": "m221",
    "game": "1.7.5028",
    "mods": 623,
-   "summary": "",
-   "modIds": [],
-   "build": "",
+   "summary": "Fixed in m222 (passed all release checks; the Workshop upload follows shortly). Tested with your 623-mod list: (1) Ideology certainty errors on colonists and world pawns, caused by Way Better Romance's per-race age curve being changed by two threads at once: 120+ errors before, 0 after; (2) Intimacy - Socio Butterfly conversation error: gone; (3) pawn drawing errors: 37 before, 0 after. In our test the colony ran faster (1,085 to 1,216 TPS) and lost no colonists. Not RimThreaded: the InspirationTweaks error and the Visible Error Logs patch error also happen without it. Thank you for the report.",
+   "modIds": [
+    "divinederivative.romance",
+    "lovelydovey.recreation.witheuterpe"
+   ],
+   "build": "m222",
    "repeats": 0
   },
   {
@@ -609,6 +612,20 @@
    "workshop": ""
   },
   {
+   "id": "lovelydovey.recreation.witheuterpe",
+   "name": "Intimacy - Socio Butterfly",
+   "status": "patched",
+   "note": "Conversation job error when a pawn reached a talk that had just ended. Fixed inside RimThreaded in m222 (the pawn picks its next job); off switch -rtmodfix:SocioConverseNoLord=off.",
+   "since": "m222",
+   "reports": [
+    13
+   ],
+   "fixes": [
+    "SocioConverseNoLord"
+   ],
+   "workshop": "3630896210"
+  },
+  {
    "id": "Phonicmas.RimDark.MankindsFinest",
    "name": "Mankinds Finest",
    "status": "patched",
@@ -954,6 +971,20 @@
     "m213: portal hauling search skipped when there is nothing to load (-rtmodfix:VifPortalSkip=off)"
    ],
    "workshop": ""
+  },
+  {
+   "id": "divinederivative.romance",
+   "name": "Way Better Romance",
+   "status": "patched",
+   "note": "Ideology certainty errors on many pawns with RimThreaded (two threads changed the age curve this mod makes per race at the same time). Fixed inside RimThreaded in m222; off switch -rtmodfix:CertaintyCurveLock=off.",
+   "since": "m222",
+   "reports": [
+    13
+   ],
+   "fixes": [
+    "CertaintyCurveLock"
+   ],
+   "workshop": "2877731755"
   },
   {
    "id": "azravos.worldpresets",
@@ -19280,5 +19311,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-05 16:23 UTC"
+ "updated": "2026-12-06 03:48 UTC"
 }
