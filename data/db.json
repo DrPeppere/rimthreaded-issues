@@ -7,7 +7,7 @@
    "rt": "m221",
    "game": "1.7.5028",
    "mods": 603,
-   "summary": "Three parts. (1) Logical Floors turned itself off (and Magic Storage's Logical Floors support with it): caused by RimThreaded. Our safety check on the game's cell lookup left an instruction prefix behind when Logical Floors patched the same method, and the game rejected it. Fixed and tested (the same error before the fix, a clean patch after); it is in the next build, which is in its release checks now. (2) Load time: confirmed; with about 600 mods RimThreaded's start-up patching takes minutes. A faster start-up is being built. (3) TPS: your profile shows most tick time in pawns off the map and in one colonist's job search; we are testing it with your mod list next. Thank you for the detailed report.",
+   "summary": "Three parts. (1) Logical Floors turned itself off (and Magic Storage's Logical Floors support with it): caused by RimThreaded. Our safety check on the game's cell lookup left an instruction prefix behind when Logical Floors patched the same method, and the game rejected it. Fixed and tested (the same error before the fix, a clean patch after); it is in the next build, which is in its release checks now. (2) Load time: confirmed; with about 600 mods RimThreaded's start-up patching took minutes. Start-up is now about a third shorter in our test with a 620-mod list (RimThreaded's own start-up work 170 s to 110 s; launch to new game 5 min 9 s to 4 min 9 s, against 3 min 27 s without RimThreaded). This goes into the same next build. More start-up work is still being looked at. (3) TPS: your profile shows most tick time in pawns off the map and in one colonist's job search; we are testing it with your mod list next. Thank you for the detailed report.",
    "modIds": [
     "moont.dd.logicalfloors",
     "mjcg.magicstorage"
@@ -19340,5 +19340,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-06 10:01 UTC"
+ "updated": "2026-12-06 16:23 UTC"
 }
