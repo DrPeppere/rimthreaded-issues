@@ -17,7 +17,7 @@
   },
   {
    "id": 13,
-   "status": "patched",
+   "status": "fixed",
    "date": "2026-12-05",
    "rt": "m221",
    "game": "1.7.5028",
@@ -432,6 +432,48 @@
    "workshop": "3414187030"
   },
   {
+   "id": "moont.dd.logicalfloors",
+   "name": "dd.Logical Floors",
+   "status": "fixed",
+   "note": "Turned itself off under RimThreaded (invalid program in the game's cell lookup, from a RimThreaded instruction prefix). Fixed inside RimThreaded in the build after m222; off switch -rtprefixcleanup=off.",
+   "since": "m223",
+   "reports": [
+    14
+   ],
+   "fixes": [
+    "PrefixCleanup"
+   ],
+   "workshop": "3813239016"
+  },
+  {
+   "id": "lovelydovey.recreation.witheuterpe",
+   "name": "Intimacy - Socio Butterfly",
+   "status": "fixed",
+   "note": "Conversation job error when a pawn reached a talk that had just ended. Fixed inside RimThreaded in m222 (the pawn picks its next job); off switch -rtmodfix:SocioConverseNoLord=off.",
+   "since": "m222",
+   "reports": [
+    13
+   ],
+   "fixes": [
+    "SocioConverseNoLord"
+   ],
+   "workshop": "3630896210"
+  },
+  {
+   "id": "divinederivative.romance",
+   "name": "Way Better Romance",
+   "status": "fixed",
+   "note": "Ideology certainty errors on many pawns with RimThreaded (two threads changed the age curve this mod makes per race at the same time). Fixed inside RimThreaded in m222; off switch -rtmodfix:CertaintyCurveLock=off.",
+   "since": "m222",
+   "reports": [
+    13
+   ],
+   "fixes": [
+    "CertaintyCurveLock"
+   ],
+   "workshop": "2877731755"
+  },
+  {
    "id": "brrainz.achtung",
    "name": "Achtung!",
    "status": "patched",
@@ -521,20 +563,6 @@
     "CeParryLock"
    ],
    "workshop": ""
-  },
-  {
-   "id": "moont.dd.logicalfloors",
-   "name": "dd.Logical Floors",
-   "status": "patched",
-   "note": "Turned itself off under RimThreaded (invalid program in the game's cell lookup, from a RimThreaded instruction prefix). Fixed inside RimThreaded in the build after m222; off switch -rtprefixcleanup=off.",
-   "since": "m223",
-   "reports": [
-    14
-   ],
-   "fixes": [
-    "PrefixCleanup"
-   ],
-   "workshop": "3813239016"
   },
   {
    "id": "Dubwise.DubsBadHygiene",
@@ -649,20 +677,6 @@
     "InfusionSoothed"
    ],
    "workshop": ""
-  },
-  {
-   "id": "lovelydovey.recreation.witheuterpe",
-   "name": "Intimacy - Socio Butterfly",
-   "status": "patched",
-   "note": "Conversation job error when a pawn reached a talk that had just ended. Fixed inside RimThreaded in m222 (the pawn picks its next job); off switch -rtmodfix:SocioConverseNoLord=off.",
-   "since": "m222",
-   "reports": [
-    13
-   ],
-   "fixes": [
-    "SocioConverseNoLord"
-   ],
-   "workshop": "3630896210"
   },
   {
    "id": "Phonicmas.RimDark.MankindsFinest",
@@ -1010,20 +1024,6 @@
     "m213: portal hauling search skipped when there is nothing to load (-rtmodfix:VifPortalSkip=off)"
    ],
    "workshop": ""
-  },
-  {
-   "id": "divinederivative.romance",
-   "name": "Way Better Romance",
-   "status": "patched",
-   "note": "Ideology certainty errors on many pawns with RimThreaded (two threads changed the age curve this mod makes per race at the same time). Fixed inside RimThreaded in m222; off switch -rtmodfix:CertaintyCurveLock=off.",
-   "since": "m222",
-   "reports": [
-    13
-   ],
-   "fixes": [
-    "CertaintyCurveLock"
-   ],
-   "workshop": "2877731755"
   },
   {
    "id": "azravos.worldpresets",
@@ -19350,5 +19350,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-07 03:55 UTC"
+ "updated": "2026-12-07 04:31 UTC"
 }
