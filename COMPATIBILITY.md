@@ -51,19 +51,11 @@ Performance and multithreading mods that change how the game ticks are listed as
 | [Vanilla Gravship Expanded - Chapter 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3799737423) | `vanillaexpanded.gravship2` | With RimThreaded m215: gravcore/gravhulk does not see VGE fuel tanks and bridge, can't launch (report 10). Being investigated. |  | [#10](REPORTS.md#report-10) |
 | [World Tech Level](https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030) | `m00nl1ght.WorldTechLevel` | Fixed in RimThreaded (it now changes shared game code after every other mod's patches); tested on a 1,500-mod list. The fix ships with the next update. |  |  |
 
-## 🔵 Fixed, update coming (4)
+## 🟢 Patched (49)
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
-| [[WG] Event Image Popup](https://steamcommunity.com/sharedfiles/filedetails/?id=3758529396) | `wowgag.eventimagepopup` | Event letters showed RimThreaded's image instead of the event's own picture (the mod looks for the sender among the code that ran, and found RimThreaded's letter queue). Fixed and tested: 31 of 63 letters wrong before, 0 of 62 after. In the next Workshop update (off switch -rtmodfix:EventImagePopupSource=off) | m223 |  |
-| [dd.Logical Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=3813239016) | `moont.dd.logicalfloors` | Turned itself off under RimThreaded (invalid program in the game's cell lookup, from a RimThreaded instruction prefix). Fixed inside RimThreaded in the build after m222; off switch -rtprefixcleanup=off. | m223 | [#14](REPORTS.md#report-14) |
-| [Intimacy - Socio Butterfly](https://steamcommunity.com/sharedfiles/filedetails/?id=3630896210) | `lovelydovey.recreation.witheuterpe` | Conversation job error when a pawn reached a talk that had just ended. Fixed inside RimThreaded in m222 (the pawn picks its next job); off switch -rtmodfix:SocioConverseNoLord=off. | m222 | [#13](REPORTS.md#report-13) |
-| [Way Better Romance](https://steamcommunity.com/sharedfiles/filedetails/?id=2877731755) | `divinederivative.romance` | Ideology certainty errors on many pawns with RimThreaded (two threads changed the age curve this mod makes per race at the same time). Fixed inside RimThreaded in m222; off switch -rtmodfix:CertaintyCurveLock=off. | m222 | [#13](REPORTS.md#report-13) |
-
-## 🟢 Patched (45)
-
-| Mod | packageId | What | Since | Reports |
-|---|---|---|---|---|
+| [[WG] Event Image Popup](https://steamcommunity.com/sharedfiles/filedetails/?id=3758529396) | `wowgag.eventimagepopup` | Event letters showed RimThreaded's image instead of the event's own picture (the mod looks for the sender among the code that ran, and found RimThreaded's letter queue). Fixed and tested: 31 of 63 letters wrong before, 0 of 62 after. On the Workshop now in m223 (off switch -rtmodfix:EventImagePopupSource=off) | m223 |  |
 | [Achtung!](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Achtung%21) | `brrainz.achtung` | 1 fix inside RimThreaded (off switch: -rtmodfix:AchtungCleanRoomReport=off) | 2026-11 |  |
 | [Adaptive Storage Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3033901359) | `adaptive.storage.framework` | 1 fix inside RimThreaded (off switch: -rtmodfix:AsfGuiOverlayList=off) | 2026-11 |  |
 | [Alpha Animals](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Alpha+Animals) | `sarg.alphaanimals` | 1 fix inside RimThreaded (off switch: -rtmodfix:VefDigForbidCorpse=off) | 2026-11 |  |
@@ -71,6 +63,7 @@ Performance and multithreading mods that change how the game ticks are listed as
 | [Alpha Memes](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Alpha+Memes) | `Sarg.AlphaMemes` | 2 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Character Editor](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Character+Editor) | `void.charactereditor` | 1 fix inside RimThreaded (off switch: -rtmodfix:CharacterEditorIcon=off) | 2026-11 |  |
 | [Combat Extended](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Combat+Extended) | `CETeam.CombatExtended` | 5 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
+| [dd.Logical Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=3813239016) | `moont.dd.logicalfloors` | Turned itself off under RimThreaded (invalid program in the game's cell lookup, from a RimThreaded instruction prefix). Fixed inside RimThreaded; on the Workshop now in m223. Off switch -rtprefixcleanup=off. | m223 | [#14](REPORTS.md#report-14) |
 | [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) | `Dubwise.DubsBadHygiene` | 1 fix inside RimThreaded (off switch: -rtmodfix:DbhBedpanReserve=off) | 2026-11 |  |
 | [Dynamic Trade Interface](https://steamcommunity.com/sharedfiles/filedetails/?id=3020706506) | `zeracronius.dynamictradeinterface` | Orbital trades opened from the comms console (and trades a colonist walks up to) showed a blank trade screen with RimThreaded: the colonist's job runs on a worker thread and the trade window could not set itself up there. Fixed in m212. | m212 |  |
 | [Giddy-Up 2](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Giddy-Up+2) | `MemeGoddess.GiddyUp` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
@@ -80,6 +73,7 @@ Performance and multithreading mods that change how the game ticks are listed as
 | [I will be back](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=I+will+be+back) | `HaiLuan.IWBB` | 1 fix inside RimThreaded (off switch: -rtmodfix:IwbbStaleCandidate=off) | 2026-11 |  |
 | [Immortals](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Immortals) | `fridgeBaron.Immortals` | 1 fix inside RimThreaded (off switch: -rtmodfix:ImmortalsSpawnedCorpseRez=off) | 2026-11 |  |
 | [Infusion 2](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Infusion+2) | `sk.infusion` | 1 fix inside RimThreaded (off switch: -rtmodfix:InfusionSoothed=off) | 2026-11 |  |
+| [Intimacy - Socio Butterfly](https://steamcommunity.com/sharedfiles/filedetails/?id=3630896210) | `lovelydovey.recreation.witheuterpe` | Conversation job error when a pawn reached a talk that had just ended. Fixed inside RimThreaded; on the Workshop now in m222 (the pawn picks its next job); off switch -rtmodfix:SocioConverseNoLord=off. | m222 | [#13](REPORTS.md#report-13) |
 | [Mankinds Finest](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Mankinds+Finest) | `Phonicmas.RimDark.MankindsFinest` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Modern Social Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3740700588) | `astryl.ModernSocialTab` | Works. Faster with large colonies since m213. | m213 |  |
 | [Moyo 2.0 - Blood Stained Business](https://steamcommunity.com/sharedfiles/filedetails/?id=3756132017) | `Nemonian.MY2` | Its armor lookup table broke under RimThreaded and then errored every tick (big slowdown). Fixed inside RimThreaded since m215 (off switch -rtmodfix:MoyoArmorCompDirect=off) | m215 | [#6](REPORTS.md#report-6) |
@@ -107,6 +101,7 @@ Performance and multithreading mods that change how the game ticks are listed as
 | [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901) | `VanillaExpanded.VanillaTradingExpanded` | Works. Settlement-news error worked around since m213. | m213 |  |
 | [Vanilla Traits Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2296404655) | `VanillaExpanded.VanillaTraitsExpanded` | 3 fixes inside RimThreaded (off switch: -rtmodfix:<name>=off) | 2026-11 |  |
 | [Vehicle Interior Framework](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Vehicle+Interior+Framework) | `Chaotic.RVInterior` | Works. Faster idle job search since m213. | m213 |  |
+| [Way Better Romance](https://steamcommunity.com/sharedfiles/filedetails/?id=2877731755) | `divinederivative.romance` | Ideology certainty errors on many pawns with RimThreaded (two threads changed the age curve this mod makes per race at the same time). Fixed inside RimThreaded; on the Workshop now in m222. Off switch -rtmodfix:CertaintyCurveLock=off. | m222 | [#13](REPORTS.md#report-13) |
 | [World Presets](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=World+Presets) | `azravos.worldpresets` | 1 fix inside RimThreaded (off switch: -rtmodfix:Harmony3Binding=off) | 2026-11 |  |
 | [Xenomorphtype](https://steamcommunity.com/sharedfiles/filedetails/?id=3596077324) | `niz.xenomorphtype` | 1 fix inside RimThreaded (off switch: -rtmodfix:XmtDrawPosDriver=off) | 2026-11 |  |
 
@@ -1945,4 +1940,4 @@ Performance and multithreading mods that change how the game ticks are listed as
 | [让露珠卵再次伟大！](https://steamcommunity.com/sharedfiles/filedetails/?id=3373605540) | `xxk.makeaxolotlegggreatagain` | Tested with RimThreaded (player report lists): no problem found. | m217 |  |
 | [鼠族名称扩展RatkinNamePlus](https://steamcommunity.com/sharedfiles/filedetails/?id=3116965370) | `thewwworld.ratkinnameplus` | Tested with RimThreaded (player report lists): no problem found. | m217 |  |
 
-_Updated 2026-12-07 04:36 UTC._
+_Updated 2026-12-07 15:17 UTC._
