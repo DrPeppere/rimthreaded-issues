@@ -41,21 +41,21 @@ Performance and multithreading mods that change how the game ticks are listed as
 | [Windows](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Windows) | `Owlchemist.Windows` | On the original RimThreaded's list (2021); newest version is for 1.4 |  |  |
 | [WOWGAG's Performance Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3797541313) | `wowgag.guiperformancepatch` | Performance mod with its own game-wide caches and tick changes. Several of its default settings change data from more than one thread under RimThreaded (plants, storage checks, text measuring), and a test on a big save was slower than without either mod. Use one performance mod at a time. |  |  |
 
-## 🟡 Being checked (6)
+## 🟡 Being checked (5)
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
-| [[WG] Event Image Popup](https://steamcommunity.com/sharedfiles/filedetails/?id=3758529396) | `wowgag.eventimagepopup` | Event letters showed RimThreaded's image instead of the event's own picture. Cause found; a fix is being tested |  |  |
 | [Avoid Friendly Fire](https://steamcommunity.com/sharedfiles/filedetails/?id=3532871145) | `falconne.AFF` | Report 8: its shared pawn-state list is filled from several threads at once under RimThreaded (empty entries, then errors every tick and in the pawn overlay). Fix inside RimThreaded in progress. |  | [#8](REPORTS.md#report-8) |
 | [CAI 5000 - Advanced AI + Fog Of War (continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3673768803) | `Krkr.rule56` | Its job log failed with RimThreaded on: it reads a helper step RimThreaded added when replaying job changes. Fixed in RimThreaded (direct calls instead); being tested. |  |  |
 | [SQUISHY Melee](https://steamcommunity.com/sharedfiles/filedetails/?id=3839642536) | `local.gunrecoil.melee` | With RimThreaded m214/m215: FPS about 1 once pawns fight (lock order with the mod's own lock). Fix confirmed, in release checks; turn SQUISHY Melee off until the next build. |  | [#7](REPORTS.md#report-7), [#9](REPORTS.md#report-9) |
 | [Vanilla Gravship Expanded - Chapter 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3799737423) | `vanillaexpanded.gravship2` | With RimThreaded m215: gravcore/gravhulk does not see VGE fuel tanks and bridge, can't launch (report 10). Being investigated. |  | [#10](REPORTS.md#report-10) |
 | [World Tech Level](https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030) | `m00nl1ght.WorldTechLevel` | Fixed in RimThreaded (it now changes shared game code after every other mod's patches); tested on a 1,500-mod list. The fix ships with the next update. |  |  |
 
-## 🔵 Fixed, update coming (3)
+## 🔵 Fixed, update coming (4)
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
+| [[WG] Event Image Popup](https://steamcommunity.com/sharedfiles/filedetails/?id=3758529396) | `wowgag.eventimagepopup` | Event letters showed RimThreaded's image instead of the event's own picture (the mod looks for the sender among the code that ran, and found RimThreaded's letter queue). Fixed and tested: 31 of 63 letters wrong before, 0 of 62 after. In the next Workshop update (off switch -rtmodfix:EventImagePopupSource=off) | m223 |  |
 | [dd.Logical Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=3813239016) | `moont.dd.logicalfloors` | Turned itself off under RimThreaded (invalid program in the game's cell lookup, from a RimThreaded instruction prefix). Fixed inside RimThreaded in the build after m222; off switch -rtprefixcleanup=off. | m223 | [#14](REPORTS.md#report-14) |
 | [Intimacy - Socio Butterfly](https://steamcommunity.com/sharedfiles/filedetails/?id=3630896210) | `lovelydovey.recreation.witheuterpe` | Conversation job error when a pawn reached a talk that had just ended. Fixed inside RimThreaded in m222 (the pawn picks its next job); off switch -rtmodfix:SocioConverseNoLord=off. | m222 | [#13](REPORTS.md#report-13) |
 | [Way Better Romance](https://steamcommunity.com/sharedfiles/filedetails/?id=2877731755) | `divinederivative.romance` | Ideology certainty errors on many pawns with RimThreaded (two threads changed the age curve this mod makes per race at the same time). Fixed inside RimThreaded in m222; off switch -rtmodfix:CertaintyCurveLock=off. | m222 | [#13](REPORTS.md#report-13) |
@@ -1945,4 +1945,4 @@ Performance and multithreading mods that change how the game ticks are listed as
 | [让露珠卵再次伟大！](https://steamcommunity.com/sharedfiles/filedetails/?id=3373605540) | `xxk.makeaxolotlegggreatagain` | Tested with RimThreaded (player report lists): no problem found. | m217 |  |
 | [鼠族名称扩展RatkinNamePlus](https://steamcommunity.com/sharedfiles/filedetails/?id=3116965370) | `thewwworld.ratkinnameplus` | Tested with RimThreaded (player report lists): no problem found. | m217 |  |
 
-_Updated 2026-12-07 04:31 UTC._
+_Updated 2026-12-07 04:36 UTC._

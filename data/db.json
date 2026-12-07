@@ -365,16 +365,6 @@
    "workshop": "3797541313"
   },
   {
-   "id": "wowgag.eventimagepopup",
-   "name": "[WG] Event Image Popup",
-   "status": "investigating",
-   "note": "Event letters showed RimThreaded's image instead of the event's own picture. Cause found; a fix is being tested",
-   "since": "",
-   "reports": [],
-   "fixes": [],
-   "workshop": "3758529396"
-  },
-  {
    "id": "falconne.AFF",
    "name": "Avoid Friendly Fire",
    "status": "investigating",
@@ -430,6 +420,18 @@
    "reports": [],
    "fixes": [],
    "workshop": "3414187030"
+  },
+  {
+   "id": "wowgag.eventimagepopup",
+   "name": "[WG] Event Image Popup",
+   "status": "fixed",
+   "note": "Event letters showed RimThreaded's image instead of the event's own picture (the mod looks for the sender among the code that ran, and found RimThreaded's letter queue). Fixed and tested: 31 of 63 letters wrong before, 0 of 62 after. In the next Workshop update (off switch -rtmodfix:EventImagePopupSource=off)",
+   "since": "m223",
+   "reports": [],
+   "fixes": [
+    "EventImagePopupSource"
+   ],
+   "workshop": "3758529396"
   },
   {
    "id": "moont.dd.logicalfloors",
@@ -19350,5 +19352,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-07 04:31 UTC"
+ "updated": "2026-12-07 04:36 UTC"
 }
