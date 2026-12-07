@@ -9,13 +9,13 @@
 :root {
   --bg: #f7f7f5; --panel: #ffffff; --text: #1d1d1b; --muted: #6b6b66; --line: #e3e3de; --accent: #2f6fb3;
   --yellow: #c99a06; --yellow-bg: #fff4cc; --orange: #c2620c; --orange-bg: #ffe6d1;
-  --green: #1e7f3c; --green-bg: #d9f2e0; --red: #b4232c; --red-bg: #fbdcdc; --grey: #6b6b66; --grey-bg: #ececea;
+  --green: #1e7f3c; --green-bg: #d9f2e0; --blue: #1f5fa8; --blue-bg: #dbe8f8; --red: #b4232c; --red-bg: #fbdcdc; --grey: #6b6b66; --grey-bg: #ececea;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #161614; --panel: #1f1f1d; --text: #ecece8; --muted: #a2a29b; --line: #34342f; --accent: #6ea8e6;
     --yellow: #f0c43c; --yellow-bg: #3d3210; --orange: #f39a4e; --orange-bg: #3e2612;
-    --green: #5bd07f; --green-bg: #15341f; --red: #f0767c; --red-bg: #3f1a1c; --grey: #b5b5ae; --grey-bg: #2c2c29;
+    --green: #5bd07f; --green-bg: #15341f; --blue: #7ab4f0; --blue-bg: #162a44; --red: #f0767c; --red-bg: #3f1a1c; --grey: #b5b5ae; --grey-bg: #2c2c29;
   }
 }
 * { box-sizing: border-box; }
@@ -42,6 +42,7 @@ code { font-size: 12.5px; color: var(--muted); word-break: break-all; }
 .pill { display: inline-block; white-space: nowrap; border-radius: 999px; padding: 2px 9px; font-size: 12.5px; font-weight: 600; }
 .s-unread, .s-investigating-mod { color: var(--yellow); background: var(--yellow-bg); }
 .s-investigating { color: var(--orange); background: var(--orange-bg); }
+.s-fixed { color: var(--blue); background: var(--blue-bg); }
 .s-patched { color: var(--green); background: var(--green-bg); }
 .s-incompatible { color: var(--red); background: var(--red-bg); }
 .s-compatible { color: var(--green); background: transparent; border: 1px solid var(--green); }
@@ -129,7 +130,8 @@ footer { color: var(--muted); font-size: 13px; margin-top: 18px; }
 const REPORT = {
   unread: ["Unread", "s-unread", "landed, not looked at yet"],
   investigating: ["Looking into it", "s-investigating", "read, cause not found yet"],
-  patched: ["Patched", "s-patched", "fixed in RimThreaded"],
+  fixed: ["Fixed, update coming", "s-fixed", "fixed in RimThreaded; the Workshop update with the fix is not out yet"],
+  patched: ["Patched", "s-patched", "fixed, and the fix is on the Workshop"],
   incompatible: ["Incompatible", "s-incompatible", "a mod that cannot be used with RimThreaded"],
   notours: ["Not RimThreaded", "s-notours", "also happens without RimThreaded"]
 };
@@ -137,7 +139,8 @@ const MOD = {
   incompatible: ["Incompatible", "s-incompatible", "do not use together with RimThreaded"],
   investigating: ["Being checked", "s-investigating-mod", "reported, being tested"],
   notours: ["Not RimThreaded", "s-notours", "has a problem of its own on 1.7"],
-  patched: ["Patched", "s-patched", "RimThreaded fixes its problems itself (each fix has its own off switch)"],
+  fixed: ["Fixed, update coming", "s-fixed", "RimThreaded fixes its problems in the next Workshop update (not out yet)"],
+  patched: ["Patched", "s-patched", "RimThreaded fixes its problems itself, fix on the Workshop (each fix has its own off switch)"],
   compatible: ["Compatible", "s-compatible", "tested with RimThreaded, no problem found"]
 };
 let db = { reports: [], mods: [] }, view = "reports", filter = null, hitId = null;
