@@ -40,10 +40,11 @@ Performance and multithreading mods that change how the game ticks are listed as
 | [Windows](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Windows) | `Owlchemist.Windows` | On the original RimThreaded's list (2021); newest version is for 1.4 |  |  |
 | [WOWGAG's Performance Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3797541313) | `wowgag.guiperformancepatch` | Performance mod with its own game-wide caches and tick changes. Several of its default settings change data from more than one thread under RimThreaded (plants, storage checks, text measuring), and a test on a big save was slower than without either mod. Use one performance mod at a time. |  |  |
 
-## 🟡 Being checked (5)
+## 🟡 Being checked (6)
 
 | Mod | packageId | What | Since | Reports |
 |---|---|---|---|---|
+| [[WG] Event Image Popup](https://steamcommunity.com/sharedfiles/filedetails/?id=3758529396) | `wowgag.eventimagepopup` | Event letters showed RimThreaded's image instead of the event's own picture. Cause found; a fix is being tested |  |  |
 | [Avoid Friendly Fire](https://steamcommunity.com/sharedfiles/filedetails/?id=3532871145) | `falconne.AFF` | Report 8: its shared pawn-state list is filled from several threads at once under RimThreaded (empty entries, then errors every tick and in the pawn overlay). Fix inside RimThreaded in progress. |  | [#8](REPORTS.md#report-8) |
 | [CAI 5000 - Advanced AI + Fog Of War (continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3673768803) | `Krkr.rule56` | Its job log failed with RimThreaded on: it reads a helper step RimThreaded added when replaying job changes. Fixed in RimThreaded (direct calls instead); being tested. |  |  |
 | [SQUISHY Melee](https://steamcommunity.com/sharedfiles/filedetails/?id=3839642536) | `local.gunrecoil.melee` | With RimThreaded m214/m215: FPS about 1 once pawns fight (lock order with the mod's own lock). Fix confirmed, in release checks; turn SQUISHY Melee off until the next build. |  | [#7](REPORTS.md#report-7), [#9](REPORTS.md#report-9) |
@@ -1938,4 +1939,4 @@ Performance and multithreading mods that change how the game ticks are listed as
 | [让露珠卵再次伟大！](https://steamcommunity.com/sharedfiles/filedetails/?id=3373605540) | `xxk.makeaxolotlegggreatagain` | Tested with RimThreaded (player report lists): no problem found. | m217 |  |
 | [鼠族名称扩展RatkinNamePlus](https://steamcommunity.com/sharedfiles/filedetails/?id=3116965370) | `thewwworld.ratkinnameplus` | Tested with RimThreaded (player report lists): no problem found. | m217 |  |
 
-_Updated 2026-12-06 16:23 UTC._
+_Updated 2026-12-07 03:55 UTC._

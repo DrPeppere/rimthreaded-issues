@@ -365,6 +365,16 @@
    "workshop": "3797541313"
   },
   {
+   "id": "wowgag.eventimagepopup",
+   "name": "[WG] Event Image Popup",
+   "status": "investigating",
+   "note": "Event letters showed RimThreaded's image instead of the event's own picture. Cause found; a fix is being tested",
+   "since": "",
+   "reports": [],
+   "fixes": [],
+   "workshop": "3758529396"
+  },
+  {
    "id": "falconne.AFF",
    "name": "Avoid Friendly Fire",
    "status": "investigating",
@@ -19340,5 +19350,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-06 16:23 UTC"
+ "updated": "2026-12-07 03:55 UTC"
 }
