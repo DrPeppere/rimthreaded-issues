@@ -2,12 +2,12 @@
  "reports": [
   {
    "id": 17,
-   "status": "fixed",
+   "status": "patched",
    "date": "2026-12-08",
    "rt": "cand236",
    "game": "1.7.5031",
    "mods": 509,
-   "summary": "Fixed, update coming. Cause was in RimThreaded: a pawn entering the pod and the pod's own update ran at the same moment on two threads, so the pod saw a pawn with no time left, finished at once and lost its cycle, and the pawn was stuck inside. Faster Biosculpter Pod and Vanilla Nutrient Paste Expanded are not the cause. Tested: about 750 stuck pods in a pod-heavy test before the fix, none after (all cycles completed and the pawns came out). We are also adding a repair that frees pawns already stuck in a pod in existing saves (yours has two). Thank you for sending the save.",
+   "summary": "Fixed in m228 (on the Workshop now). Cause was in RimThreaded: a pawn entering the pod and the pod's own update ran at the same moment on two threads, so the pod finished at once, lost its cycle and the pawn was stuck inside. Entering a building now runs safely after the worker threads. Pods already stuck in a save let the pawn out when the save loads.",
    "modIds": [
     "VanillaExpanded.VNutrientE",
     "Inglix.FasterBiosculpterPod"
@@ -29,12 +29,12 @@
   },
   {
    "id": 15,
-   "status": "fixed",
+   "status": "patched",
    "date": "2026-12-07",
    "rt": "m223",
    "game": "1.7.5031",
    "mods": 415,
-   "summary": "Fixed, update coming. Cause was in RimThreaded: to keep the colonist tables safe for several threads, RimThreaded gave every caller its own copy of the column list, so the table's own list stayed empty; Work Tab reads that list directly and drew a blank tab. Now the table's list is filled again and callers still get their own copy. Tested with your 415-mod list: the Work tab draws and its errors are gone. While testing we also fixed about 170 load errors from RimThreaded's built-in Combat Extended patches on lists that have GrimWorld mods but no Combat Extended. The Implants cross-reference error at save load is the Implants mod's own (it happens the same way without RimThreaded). Colony Groups is not involved. Thank you for the report.",
+   "summary": "Fixed in m228 (on the Workshop now). Cause was in RimThreaded: to keep the colonist tables safe for several threads, it gave every caller its own copy of the column list, so the table's own list stayed empty and Work Tab drew a blank tab with errors. The table's list is filled again; callers still get their own copy. Also fixed: about 170 load errors from our 40k/Combat Extended compatibility patches on lists without Combat Extended.",
    "modIds": [
     "fluffy.worktab"
    ],
@@ -43,12 +43,12 @@
   },
   {
    "id": 14,
-   "status": "fixed",
+   "status": "patched",
    "date": "2026-12-06",
    "rt": "m221",
    "game": "1.7.5028",
    "mods": 603,
-   "summary": "Fixed, coming in the next update (m228). The longer loading time was fixed in m223 (already on the Workshop). The lower TPS: when drawing a busy screen takes most of each frame, RimThreaded gave the game too little time for ticks at speeds 1-3. The new rule gives ticks their full share: in our test of that case, speed 3 went from 69 to 274 TPS (the game's limit). On Ultrafast your mod list already ran about 57% faster than without RimThreaded. Please retest after the update.",
+   "summary": "Fixed in m228 (on the Workshop now). The longer loading time was fixed in m223. The lower TPS: when drawing a busy screen takes most of each frame, RimThreaded gave the game too little time for ticks at speeds 1-3. Now ticks get their full share: in our test of that case, speed 3 went from 69 to 274 TPS (the game's limit). On Ultrafast your mod list already ran about 57% faster than without RimThreaded. Please retest and send a new report if it is still slow.",
    "modIds": [
     "moont.dd.logicalfloors",
     "mjcg.magicstorage"
@@ -19393,5 +19393,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-09 20:18 UTC"
+ "updated": "2026-12-09 20:34 UTC"
 }
