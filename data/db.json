@@ -2,13 +2,16 @@
  "reports": [
   {
    "id": 17,
-   "status": "investigating",
+   "status": "fixed",
    "date": "2026-12-08",
    "rt": "cand236",
    "game": "1.7.5031",
    "mods": 509,
-   "summary": "Report received; reading the attached log and reproducing it with your mod list.",
-   "modIds": [],
+   "summary": "Fixed, update coming. Cause was in RimThreaded: a pawn entering the pod and the pod's own update ran at the same moment on two threads, so the pod saw a pawn with no time left, finished at once and lost its cycle, and the pawn was stuck inside. Faster Biosculpter Pod and Vanilla Nutrient Paste Expanded are not the cause. Tested: about 750 stuck pods in a pod-heavy test before the fix, none after (all cycles completed and the pawns came out). We are also adding a repair that frees pawns already stuck in a pod in existing saves (yours has two). Thank you for sending the save.",
+   "modIds": [
+    "VanillaExpanded.VNutrientE",
+    "Inglix.FasterBiosculpterPod"
+   ],
    "build": "",
    "repeats": 0
   },
@@ -19390,5 +19393,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-09 09:00 UTC"
+ "updated": "2026-12-09 09:31 UTC"
 }
