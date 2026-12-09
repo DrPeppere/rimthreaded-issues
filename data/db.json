@@ -2,36 +2,36 @@
  "reports": [
   {
    "id": 17,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-08",
    "rt": "cand236",
    "game": "1.7.5031",
    "mods": 509,
-   "summary": "",
+   "summary": "Report received; reading the attached log and reproducing it with your mod list.",
    "modIds": [],
    "build": "",
    "repeats": 0
   },
   {
    "id": 16,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-07",
    "rt": "m221",
    "game": "1.7.5028",
    "mods": 617,
-   "summary": "",
+   "summary": "Report received; reading the attached log and reproducing it with your mod list.",
    "modIds": [],
    "build": "",
    "repeats": 0
   },
   {
    "id": 15,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-07",
    "rt": "m223",
    "game": "1.7.5031",
    "mods": 415,
-   "summary": "",
+   "summary": "Report received; reading the attached log and reproducing it with your mod list.",
    "modIds": [],
    "build": "",
    "repeats": 0
@@ -19388,5 +19388,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-09 07:16 UTC"
+ "updated": "2026-12-09 07:35 UTC"
 }
