@@ -14,14 +14,14 @@
   },
   {
    "id": 16,
-   "status": "investigating",
+   "status": "notours",
    "date": "2026-12-07",
    "rt": "m221",
    "game": "1.7.5028",
    "mods": 617,
-   "summary": "Report received; reading the attached log and reproducing it with your mod list.",
+   "summary": "Not a RimThreaded bug; mostly working as designed. (1) About 12 fps at speed 4: at the top speed RimThreaded spends 66 ms of each frame on game ticks (the base game uses 45 ms), so the game runs as many ticks as possible and draws fewer frames. Your log shows about 1,450 ticks per second on average. For smoother frames at speed 4, lower 'Ticking time per frame at Ultrafast' in RimThreaded's settings (for example to 30), or play at speed 3. (2) 99% CPU and 3% GPU: all cores are busy running the game at full speed, and few frames are drawn; that is expected at speed 4. (3) Errors: the Ideology certainty error on a colonist is the bug from report 13, fixed in m222, so please update RimThreaded (you are on m221). The other errors are load-time patch errors from other mods (Ideo Roles Don't Forbid Work, Ancient urban ruins' Combat Extended patch, Visible Error Logs) and do not involve RimThreaded. Thank you for the report.",
    "modIds": [],
-   "build": "",
+   "build": "m221",
    "repeats": 0
   },
   {
@@ -19388,5 +19388,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-09 07:35 UTC"
+ "updated": "2026-12-09 07:38 UTC"
 }
