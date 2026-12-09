@@ -48,7 +48,7 @@
    "rt": "m221",
    "game": "1.7.5028",
    "mods": 603,
-   "summary": "Fixed, coming in the next update (m228). When drawing a busy screen takes most of each frame, RimThreaded gave the game too little time for ticks at speeds 1-3, so TPS dropped. The new rule gives ticks their full share: in our test of that case, speed 3 went from 69 to 274 TPS (the game's limit). On Ultrafast your mod list already ran about 57% faster than without RimThreaded. Please retest after the update.",
+   "summary": "Fixed, coming in the next update (m228). The longer loading time was fixed in m223 (already on the Workshop). The lower TPS: when drawing a busy screen takes most of each frame, RimThreaded gave the game too little time for ticks at speeds 1-3. The new rule gives ticks their full share: in our test of that case, speed 3 went from 69 to 274 TPS (the game's limit). On Ultrafast your mod list already ran about 57% faster than without RimThreaded. Please retest after the update.",
    "modIds": [
     "moont.dd.logicalfloors",
     "mjcg.magicstorage"
