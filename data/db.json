@@ -29,12 +29,12 @@
   },
   {
    "id": 15,
-   "status": "investigating",
+   "status": "fixed",
    "date": "2026-12-07",
    "rt": "m223",
    "game": "1.7.5031",
    "mods": 415,
-   "summary": "Cause found, and it is RimThreaded's: to make the colonist tables safe for several threads, RimThreaded hands every caller its own copy of the table's column list, so the table's own list stayed empty. Work Tab reads that list directly, so it failed every frame and drew a blank tab. Colony Groups is not involved. A fix is written (the table's own list is filled again, each caller still gets its own copy) and is being tested with your mod list now. Thank you for the report.",
+   "summary": "Fixed, update coming. Cause was in RimThreaded: to keep the colonist tables safe for several threads, RimThreaded gave every caller its own copy of the column list, so the table's own list stayed empty; Work Tab reads that list directly and drew a blank tab. Now the table's list is filled again and callers still get their own copy. Tested with your 415-mod list: the Work tab draws and its errors are gone. While testing we also fixed about 170 load errors from RimThreaded's built-in Combat Extended patches on lists that have GrimWorld mods but no Combat Extended. The Implants cross-reference error at save load is the Implants mod's own (it happens the same way without RimThreaded). Colony Groups is not involved. Thank you for the report.",
    "modIds": [
     "fluffy.worktab"
    ],
@@ -19393,5 +19393,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-09 09:31 UTC"
+ "updated": "2026-12-09 09:56 UTC"
 }
