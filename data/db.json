@@ -12,7 +12,7 @@
     "VanillaExpanded.VNutrientE",
     "Inglix.FasterBiosculpterPod"
    ],
-   "build": "",
+   "build": "m228",
    "repeats": 0
   },
   {
@@ -38,22 +38,22 @@
    "modIds": [
     "fluffy.worktab"
    ],
-   "build": "",
+   "build": "m228",
    "repeats": 0
   },
   {
    "id": 14,
-   "status": "investigating",
+   "status": "fixed",
    "date": "2026-12-06",
    "rt": "m221",
    "game": "1.7.5028",
    "mods": 603,
-   "summary": "Three parts. (1) Logical Floors turned itself off (and Magic Storage's Logical Floors support with it): caused by RimThreaded; fixed in m223, on the Workshop now. (2) Load time: about a third shorter since m223 (on the Workshop now). (3) TPS: we ran your mod list (all 504 Workshop mods; your 62 local-only mods were not available) on a new colony with and without RimThreaded: with RimThreaded it was about 57% faster (3,279 against 2,095 ticks per second at top speed), and at speed 3 it drew far smoother (184 fps against 74). The colonist-off-map cost and the slow job search in your profile come from mods' own code. One RimThreaded cause remains likely on screens where drawing takes very long (your frames spent 67 ms drawing): the game then left too little time for ticks at speeds 1-3. A fix for that is written and being tested now. Thank you for the detailed report.",
+   "summary": "Fixed, coming in the next update (m228). When drawing a busy screen takes most of each frame, RimThreaded gave the game too little time for ticks at speeds 1-3, so TPS dropped. The new rule gives ticks their full share: in our test of that case, speed 3 went from 69 to 274 TPS (the game's limit). On Ultrafast your mod list already ran about 57% faster than without RimThreaded. Please retest after the update.",
    "modIds": [
     "moont.dd.logicalfloors",
     "mjcg.magicstorage"
    ],
-   "build": "",
+   "build": "m228",
    "repeats": 0
   },
   {
@@ -19393,5 +19393,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-09 16:52 UTC"
+ "updated": "2026-12-09 20:18 UTC"
 }
