@@ -31,8 +31,10 @@
    "rt": "m223",
    "game": "1.7.5031",
    "mods": 415,
-   "summary": "Report received; reading the attached log and reproducing it with your mod list.",
-   "modIds": [],
+   "summary": "Cause found, and it is RimThreaded's: to make the colonist tables safe for several threads, RimThreaded hands every caller its own copy of the table's column list, so the table's own list stayed empty. Work Tab reads that list directly, so it failed every frame and drew a blank tab. Colony Groups is not involved. A fix is written (the table's own list is filled again, each caller still gets its own copy) and is being tested with your mod list now. Thank you for the report.",
+   "modIds": [
+    "fluffy.worktab"
+   ],
    "build": "",
    "repeats": 0
   },
@@ -19388,5 +19390,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-09 07:38 UTC"
+ "updated": "2026-12-09 09:00 UTC"
 }
