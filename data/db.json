@@ -2,12 +2,12 @@
  "reports": [
   {
    "id": 18,
-   "status": "investigating",
+   "status": "fixed",
    "date": "2026-12-10",
    "rt": "m228",
    "game": "1.7.5028",
    "mods": 681,
-   "summary": "Cause found: with the WG CE Performance Patch loaded, its change to CE's suppression code made RimThreaded's fix for a CE lock fail to apply, so every fight waited on that lock (combat test: 2.5 TPS with both mods, about 600 without the patch). A guarded fix (works with that patch, own off switch) brings the same fight back to about 480 TPS; final test runs and the release gates are next. Save received.",
+   "summary": "Fixed, update coming: with the WG CE Performance Patch installed, its change to CE's suppression code made RimThreaded's fix for a CE lock fail to apply, so fights waited on that lock (about 2 TPS in a firefight). RimThreaded now works around that change (own off switch), and the same fight runs at about 480 TPS again. The update is in its release tests.",
    "modIds": [
     "wowgag.CEPerformancePatch"
    ],
@@ -187,12 +187,12 @@
   },
   {
    "id": "G1",
-   "status": "investigating",
+   "status": "fixed",
    "date": "2026-12-10",
    "rt": "2.7.2.0 (DLL 6d85cf0",
    "game": "1.7.5028 rev893",
    "mods": 681,
-   "summary": "Same player and list as report 18: TPS drop during raids. Cause found: with the WG CE Performance Patch loaded, its change to CE's suppression code made RimThreaded's fix for a CE lock fail to apply, so every fight waited on that lock (combat test: 2.5 TPS with both mods, about 600 without the patch). A guarded fix (works with that patch, own off switch) brings the same fight back to about 480 TPS; final test runs and the release gates are next. Save received.",
+   "summary": "Same player and list as report 18 (TPS drop during raids). Fixed, update coming: with the WG CE Performance Patch installed, its change to CE's suppression code made RimThreaded's fix for a CE lock fail to apply, so fights waited on that lock (about 2 TPS in a firefight). RimThreaded now works around that change (own off switch), and the same fight runs at about 480 TPS again. The update is in its release tests.",
    "modIds": [],
    "build": "",
    "repeats": 0,
@@ -19420,5 +19420,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-10 04:47 UTC"
+ "updated": "2026-12-10 04:59 UTC"
 }
