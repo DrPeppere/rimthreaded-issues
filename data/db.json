@@ -2,16 +2,16 @@
  "reports": [
   {
    "id": 18,
-   "status": "fixed",
+   "status": "patched",
    "date": "2026-12-10",
    "rt": "m228",
    "game": "1.7.5028",
    "mods": 681,
-   "summary": "Fixed, update coming: with the WG CE Performance Patch installed, its change to CE's suppression code made RimThreaded's fix for a CE lock fail to apply, so fights waited on that lock (about 2 TPS in a firefight). RimThreaded now works around that change (own off switch), and the same fight runs at about 480 TPS again. The update is in its release tests.",
+   "summary": "Patched in m229 (on the Workshop now): with the WG CE Performance Patch installed, its change to CE's suppression code made RimThreaded's fix for a CE lock fail to apply, so fights waited on that lock (about 2 TPS in a firefight). RimThreaded now runs both mods' changes in a safe order (own off switch); the same fight runs at about 485 TPS.",
    "modIds": [
     "wowgag.CEPerformancePatch"
    ],
-   "build": "",
+   "build": "m229",
    "repeats": 0
   },
   {
@@ -187,14 +187,14 @@
   },
   {
    "id": "G1",
-   "status": "fixed",
+   "status": "patched",
    "date": "2026-12-10",
    "rt": "2.7.2.0 (DLL 6d85cf0",
    "game": "1.7.5028 rev893",
    "mods": 681,
-   "summary": "Same player and list as report 18 (TPS drop during raids). Fixed, update coming: with the WG CE Performance Patch installed, its change to CE's suppression code made RimThreaded's fix for a CE lock fail to apply, so fights waited on that lock (about 2 TPS in a firefight). RimThreaded now works around that change (own off switch), and the same fight runs at about 480 TPS again. The update is in its release tests.",
+   "summary": "Same player and list as report 18 (TPS drop during raids). Patched in m229 (on the Workshop now): with the WG CE Performance Patch installed, its change to CE's suppression code made RimThreaded's fix for a CE lock fail to apply, so fights waited on that lock (about 2 TPS in a firefight). RimThreaded now runs both mods' changes in a safe order (own off switch); the same fight runs at about 485 TPS.",
    "modIds": [],
-   "build": "",
+   "build": "m229",
    "repeats": 0,
    "issue": 1
   }
@@ -19420,5 +19420,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-10 04:59 UTC"
+ "updated": "2026-12-10 06:19 UTC"
 }
