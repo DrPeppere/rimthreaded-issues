@@ -2,13 +2,16 @@
  "reports": [
   {
    "id": 18,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-10",
    "rt": "m228",
    "game": "1.7.5028",
    "mods": 681,
-   "summary": "",
-   "modIds": [],
+   "summary": "Combat TPS drop on a big Combat Extended list (681 mods) that also runs the WG CE Performance Patch, Overclock and other speed mods. No RimThreaded error in the report. Our speed-mod research already found that the CE Performance Patch and RimThreaded patch the same line-of-fire and suppression code; a guarded fix for that overlap is being made and tested on a big combat save. Save received.",
+   "modIds": [
+    "wowgag.CEPerformancePatch",
+    "soap.overclock"
+   ],
    "build": "",
    "repeats": 0
   },
@@ -185,12 +188,12 @@
   },
   {
    "id": "G1",
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-10",
    "rt": "2.7.2.0 (DLL 6d85cf0",
    "game": "1.7.5028 rev893",
    "mods": 681,
-   "summary": "",
+   "summary": "Same player and list as report 18: TPS drop during raids. Combat TPS drop on a big Combat Extended list (681 mods) that also runs the WG CE Performance Patch, Overclock and other speed mods. No RimThreaded error in the report. Our speed-mod research already found that the CE Performance Patch and RimThreaded patch the same line-of-fire and suppression code; a guarded fix for that overlap is being made and tested on a big combat save. Save received.",
    "modIds": [],
    "build": "",
    "repeats": 0,
@@ -19418,5 +19421,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-10 02:17 UTC"
+ "updated": "2026-12-10 02:49 UTC"
 }
