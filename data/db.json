@@ -2,12 +2,12 @@
  "reports": [
   {
    "id": 18,
-   "status": "patched",
+   "status": "investigating",
    "date": "2026-12-10",
    "rt": "m228",
    "game": "1.7.5028",
    "mods": 681,
-   "summary": "Patched in m229 (on the Workshop now): with the WG CE Performance Patch installed, its change to CE's suppression code made RimThreaded's fix for a CE lock fail to apply, so fights waited on that lock (about 2 TPS in a firefight). RimThreaded now runs both mods' changes in a safe order (own off switch); the same fight runs at about 485 TPS.",
+   "summary": "Not fixed yet. m229-m231 removed the big combat stall with WG CE Performance Patch (2.5 TPS -> about 485 in our fight test), but RimThreaded is still slower than playing without it in that fight (about 614). Testing your save and full mod list now to find the rest.",
    "modIds": [
     "wowgag.CEPerformancePatch"
    ],
@@ -187,12 +187,12 @@
   },
   {
    "id": "G1",
-   "status": "patched",
+   "status": "investigating",
    "date": "2026-12-10",
    "rt": "2.7.2.0 (DLL 6d85cf0",
    "game": "1.7.5028 rev893",
    "mods": 681,
-   "summary": "Same player and list as report 18 (TPS drop during raids). Patched in m229 (on the Workshop now): with the WG CE Performance Patch installed, its change to CE's suppression code made RimThreaded's fix for a CE lock fail to apply, so fights waited on that lock (about 2 TPS in a firefight). RimThreaded now runs both mods' changes in a safe order (own off switch); the same fight runs at about 485 TPS.",
+   "summary": "Not fixed yet. m229-m231 removed the big combat stall with WG CE Performance Patch (2.5 TPS -> about 485 in our fight test), but RimThreaded is still slower than playing without it in that fight (about 614). Testing your save and full mod list now to find the rest.",
    "modIds": [],
    "build": "m229",
    "repeats": 0,
@@ -19420,5 +19420,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-10 06:19 UTC"
+ "updated": "2026-12-10 10:34 UTC"
 }
