@@ -1,6 +1,18 @@
 {
  "reports": [
   {
+   "id": 18,
+   "status": "unread",
+   "date": "2026-12-10",
+   "rt": "m228",
+   "game": "1.7.5028",
+   "mods": 681,
+   "summary": "",
+   "modIds": [],
+   "build": "",
+   "repeats": 0
+  },
+  {
    "id": 17,
    "status": "patched",
    "date": "2026-12-08",
@@ -170,6 +182,19 @@
    ],
    "build": "m210",
    "repeats": 0
+  },
+  {
+   "id": "G1",
+   "status": "unread",
+   "date": "2026-12-10",
+   "rt": "2.7.2.0 (DLL 6d85cf0",
+   "game": "1.7.5028 rev893",
+   "mods": 681,
+   "summary": "",
+   "modIds": [],
+   "build": "",
+   "repeats": 0,
+   "issue": 1
   }
  ],
  "mods": [
@@ -19393,5 +19418,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-09 20:34 UTC"
+ "updated": "2026-12-10 02:17 UTC"
 }
