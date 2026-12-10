@@ -7,7 +7,7 @@
    "rt": "m228",
    "game": "1.7.5028",
    "mods": 681,
-   "summary": "Not fixed yet. The combat stall fix in m229-m231 works: without it, a fight on your mod list drops to about 12 TPS. In our big CE fight test RimThreaded m231 is now faster than playing without it (about 718 vs 606 TPS). On your own save it is not faster yet, so we keep measuring and fixing; this stays open until RimThreaded beats vanilla on your save too.",
+   "summary": "Not fixed yet. The combat stall fix in m229-m231 works: without it, a fight on your mod list drops to about 12 TPS. In our big CE fight test RimThreaded m231 is now faster than playing without it (about 718 vs 606 TPS). On your own save the first runs were spoiled (the save's autosave overwrote itself between runs), so clean runs with and without RimThreaded are going now. This stays open until RimThreaded beats vanilla on your save too.",
    "modIds": [
     "wowgag.CEPerformancePatch"
    ],
@@ -192,7 +192,7 @@
    "rt": "2.7.2.0 (DLL 6d85cf0",
    "game": "1.7.5028 rev893",
    "mods": 681,
-   "summary": "Not fixed yet. The combat stall fix in m229-m231 works: without it, a fight on your mod list drops to about 12 TPS. In our big CE fight test RimThreaded m231 is now faster than playing without it (about 718 vs 606 TPS). On your own save it is not faster yet, so we keep measuring and fixing; this stays open until RimThreaded beats vanilla on your save too.",
+   "summary": "Not fixed yet. The combat stall fix in m229-m231 works: without it, a fight on your mod list drops to about 12 TPS. In our big CE fight test RimThreaded m231 is now faster than playing without it (about 718 vs 606 TPS). On your own save the first runs were spoiled (the save's autosave overwrote itself between runs), so clean runs with and without RimThreaded are going now. This stays open until RimThreaded beats vanilla on your save too.",
    "modIds": [],
    "build": "m229",
    "repeats": 0,
