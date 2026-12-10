@@ -7,7 +7,7 @@
    "rt": "m228",
    "game": "1.7.5028",
    "mods": 681,
-   "summary": "Patched in m231 (on the Workshop now). The combat stall with WG CE Performance Patch is fixed: without the fix a fight on your mod list drops to about 12 TPS. On your own save and full mod list RimThreaded m231 is now faster than playing without it: about 705 vs 549 TPS in normal play and 851 vs 581 in a big fight. One World Domination quest step still pauses the game for about half a minute every so often, with or without RimThreaded; that is the mod's own work, not RimThreaded.",
+   "summary": "Patched in m231 (on the Workshop).",
    "modIds": [
     "wowgag.CEPerformancePatch"
    ],
@@ -192,7 +192,7 @@
    "rt": "2.7.2.0 (DLL 6d85cf0",
    "game": "1.7.5028 rev893",
    "mods": 681,
-   "summary": "Patched in m231 (on the Workshop now). The combat stall with WG CE Performance Patch is fixed: without the fix a fight on your mod list drops to about 12 TPS. On your own save and full mod list RimThreaded m231 is now faster than playing without it: about 705 vs 549 TPS in normal play and 851 vs 581 in a big fight. One World Domination quest step still pauses the game for about half a minute every so often, with or without RimThreaded; that is the mod's own work, not RimThreaded.",
+   "summary": "Patched in m231 (on the Workshop).",
    "modIds": [],
    "build": "m229",
    "repeats": 0,
@@ -19420,5 +19420,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-10 18:48 UTC"
+ "updated": "2026-12-10 19:01 UTC"
 }
