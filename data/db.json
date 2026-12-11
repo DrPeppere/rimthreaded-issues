@@ -2,12 +2,12 @@
  "reports": [
   {
    "id": 19,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-11",
    "rt": "m231",
    "game": "1.7.5028",
    "mods": 682,
-   "summary": "",
+   "summary": "Looking at it: testing your save at speeds 2 and 3, with and without RimThreaded, including a fight away from your colonists.",
    "modIds": [],
    "build": "",
    "repeats": 0
@@ -19432,5 +19432,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-11 01:40 UTC"
+ "updated": "2026-12-11 01:57 UTC"
 }
