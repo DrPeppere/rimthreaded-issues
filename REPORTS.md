@@ -17,6 +17,7 @@ Patched and incompatible mods are collected in [COMPATIBILITY.md](COMPATIBILITY.
 
 | Report | Status | Date | RimThreaded | RimWorld | Mods | Summary | Mods involved | Fixed in |
 |---|---|---|---|---|---|---|---|---|
+| <a id="report-24"></a>**24** | 🟡 Unread | 2026-12-27 |  | 1.7.5041 | 1 | (not read yet) |  |  |
 | <a id="report-23"></a>**23** | 🟡 Unread | 2026-12-21 | m232 | 1.7.5041 | 704 | (not read yet) |  |  |
 | <a id="report-22"></a>**22** | 🟡 Unread | 2026-12-17 | m232 | 1.7.5041 | 210 | (not read yet) |  |  |
 | <a id="report-21"></a>**21** | 🟡 Unread | 2026-12-17 | m232 | 1.7.5041 | 210 | (not read yet) |  |  |
@@ -37,4 +38,4 @@ Patched and incompatible mods are collected in [COMPATIBILITY.md](COMPATIBILITY.
 | <a id="report-4"></a>**4** | 🔴 Incompatible | 2026-11-28 | 2.7.2.0 | 1.7.5005 | 15 | Pawn jobs broke ('tried to get CurToil'), game unplayable. Cause: Butter++ takes over the game's tick list. Butter++ is now marked incompatible; turn it off when using RimThreaded. | [Butter++](https://steamcommunity.com/workshop/browse/?appid=294100&searchtext=Butter%2B%2B) | m210 |
 | <a id="report-G1"></a>[GitHub #1](https://github.com/DrPeppere/rimthreaded-issues/issues/1) | 🟢 Patched | 2026-12-10 | 2.7.2.0 (DLL 6d85cf0 | 1.7.5028 rev893 | 681 | Patched in m231 (on the Workshop). |  | m229 |
 
-_Updated 2026-12-21 00:27 UTC._
+_Updated 2026-12-27 13:58 UTC._
