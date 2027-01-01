@@ -62,12 +62,12 @@
   },
   {
    "id": 19,
-   "status": "investigating",
+   "status": "fixed",
    "date": "2026-12-11",
    "rt": "m231",
    "game": "1.7.5028",
    "mods": 682,
-   "summary": "Found: after a caravan ambush the battle map never closed and threw an error every tick (with Vehicle Framework's debug build). Fixed for the next update; checking the slowdown itself.",
+   "summary": "Fixed, update coming: after a caravan fight the battle map never closed and threw an error every tick, which slowed the whole game. Confirmed on the sent save: about 680 TPS at speed 3 during a fight (243 before the fix, about 300 without RimThreaded).",
    "modIds": [],
    "build": "",
    "repeats": 0
@@ -19492,5 +19492,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2027-01-01 17:55 UTC"
+ "updated": "2027-01-01 20:03 UTC"
 }
