@@ -2,72 +2,72 @@
  "reports": [
   {
    "id": 24,
-   "status": "investigating",
+   "status": "fixed",
    "date": "2026-12-27",
    "rt": "",
    "game": "1.7.5041",
    "mods": 1,
-   "summary": "",
+   "summary": "Fixed, update coming: Milira / Ariandel Library melee swings now start on the main thread.",
    "modIds": [],
    "build": "",
    "repeats": 0
   },
   {
    "id": 23,
-   "status": "investigating",
+   "status": "fixed",
    "date": "2026-12-21",
    "rt": "m232",
    "game": "1.7.5041",
    "mods": 704,
-   "summary": "",
+   "summary": "Fixed, update coming: Vehicle Framework's vehicle list can now be read by the work searches.",
    "modIds": [],
    "build": "",
    "repeats": 0
   },
   {
    "id": 22,
-   "status": "investigating",
+   "status": "fixed",
    "date": "2026-12-17",
    "rt": "m232",
    "game": "1.7.5041",
    "mods": 210,
-   "summary": "",
+   "summary": "Fixed, update coming: colonists stopped looking for work while a mod machine (Dead Man's Switch printer, More Useful Materials synthesizer) was running. Confirmed on the sent save.",
    "modIds": [],
    "build": "",
    "repeats": 0
   },
   {
    "id": 21,
-   "status": "investigating",
+   "status": "fixed",
    "date": "2026-12-17",
    "rt": "m232",
    "game": "1.7.5041",
    "mods": 210,
-   "summary": "",
+   "summary": "Fixed, update coming: colonists stopped looking for work while a mod machine (Dead Man's Switch printer, More Useful Materials synthesizer) was running. Confirmed on the sent save.",
    "modIds": [],
    "build": "",
    "repeats": 0
   },
   {
    "id": 20,
-   "status": "investigating",
+   "status": "fixed",
    "date": "2026-12-17",
    "rt": "m232",
    "game": "1.7.5041",
    "mods": 233,
-   "summary": "",
+   "summary": "Fixed, update coming: colonists stopped looking for work while a mod machine (Dead Man's Switch printer, More Useful Materials synthesizer) was running. Confirmed on the sent save.",
    "modIds": [],
    "build": "",
    "repeats": 0
   },
   {
    "id": 19,
-   "status": "patched",
+   "status": "investigating",
    "date": "2026-12-11",
    "rt": "m231",
    "game": "1.7.5028",
    "mods": 682,
-   "summary": "Patched in m232 (on the Workshop).",
+   "summary": "Found: after a caravan ambush the battle map never closed and threw an error every tick (with Vehicle Framework's debug build). Fixed for the next update; checking the slowdown itself.",
    "modIds": [],
    "build": "",
    "repeats": 0
@@ -19492,5 +19492,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2027-01-01 17:07 UTC"
+ "updated": "2027-01-01 17:55 UTC"
 }
