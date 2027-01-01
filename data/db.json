@@ -2,7 +2,7 @@
  "reports": [
   {
    "id": 24,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-27",
    "rt": "",
    "game": "1.7.5041",
@@ -14,7 +14,7 @@
   },
   {
    "id": 23,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-21",
    "rt": "m232",
    "game": "1.7.5041",
@@ -26,7 +26,7 @@
   },
   {
    "id": 22,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-17",
    "rt": "m232",
    "game": "1.7.5041",
@@ -38,7 +38,7 @@
   },
   {
    "id": 21,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-17",
    "rt": "m232",
    "game": "1.7.5041",
@@ -50,7 +50,7 @@
   },
   {
    "id": 20,
-   "status": "unread",
+   "status": "investigating",
    "date": "2026-12-17",
    "rt": "m232",
    "game": "1.7.5041",
@@ -19492,5 +19492,5 @@
    "workshop": "3116965370"
   }
  ],
- "updated": "2026-12-27 13:58 UTC"
+ "updated": "2027-01-01 17:07 UTC"
 }
